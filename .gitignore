@@ -1,2 +1,12 @@
 # 제출용 산출물(ZIP·PDF)은 저장소에 넣지 않음
 제출물/
+
+# API 키 등 비밀정보 (커밋 금지)
+.elevenlabs_key.txt
+*.key.txt
+
+# W-CONNECT 시연영상 작업물(음성·녹화·결과)
+W-CONNECT-video/out/
+W-CONNECT-video/audio/
+W-CONNECT-video/.data/
+W-CONNECT-video/shots/

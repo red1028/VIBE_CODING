@@ -1,0 +1,575 @@
+{
+  "engine": "paddle_onnx",
+  "samples": 14,
+  "fields_total": 88,
+  "fields_correct": 79,
+  "accuracy": 0.8977,
+  "seconds": 31.4,
+  "per_field": {
+    "company": {
+      "correct": 9,
+      "total": 10
+    },
+    "company_en": {
+      "correct": 3,
+      "total": 3
+    },
+    "department": {
+      "correct": 9,
+      "total": 11
+    },
+    "email": {
+      "correct": 14,
+      "total": 14
+    },
+    "fax": {
+      "correct": 2,
+      "total": 2
+    },
+    "mobile": {
+      "correct": 13,
+      "total": 13
+    },
+    "name": {
+      "correct": 10,
+      "total": 14
+    },
+    "name_en": {
+      "correct": 1,
+      "total": 1
+    },
+    "phone": {
+      "correct": 5,
+      "total": 5
+    },
+    "position": {
+      "correct": 8,
+      "total": 9
+    },
+    "postal_code": {
+      "correct": 2,
+      "total": 2
+    },
+    "title": {
+      "correct": 1,
+      "total": 2
+    },
+    "website": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "note": "가상(합성) 명함 이미지 기준 측정값. 실제 명함 인식 정확도로 해석하지 말 것.",
+  "detail": [
+    {
+      "sample": "01_kr_basic",
+      "fields": {
+        "name": {
+          "expected": "김민준",
+          "got": "김민준",
+          "ok": true
+        },
+        "company": {
+          "expected": "한빛에너지기술(주)",
+          "got": "한빛에너지기술(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "스마트발전사업부",
+          "got": "스마트발전사업부",
+          "ok": true
+        },
+        "position": {
+          "expected": "책임연구원",
+          "got": "책임연구원",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-1234",
+          "got": "010-0000-1234",
+          "ok": true
+        },
+        "phone": {
+          "expected": "02-000-1234",
+          "got": "02-000-1234",
+          "ok": true
+        },
+        "fax": {
+          "expected": "02-000-1235",
+          "got": "02-000-1235",
+          "ok": true
+        },
+        "email": {
+          "expected": "minjun.kim@hanbit-energy.example",
+          "got": "minjun.kim@hanbit-energy.example",
+          "ok": true
+        },
+        "website": {
+          "expected": "www.hanbit-energy.example",
+          "got": "www.hanbit-energy.example",
+          "ok": true
+        },
+        "postal_code": {
+          "expected": "04500",
+          "got": "04500",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "02_en_basic",
+      "fields": {
+        "name": {
+          "expected": "Emily Carter",
+          "got": "Emily Carter",
+          "ok": true
+        },
+        "company_en": {
+          "expected": "Bluefield Grid Solutions Inc.",
+          "got": "Bluefield Grid Solutions Inc.",
+          "ok": true
+        },
+        "position": {
+          "expected": "Senior Manager",
+          "got": "Senior Manager",
+          "ok": true
+        },
+        "department": {
+          "expected": "Business Development",
+          "got": "Business Development",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "+82 10-0000-2002",
+          "got": "+82 10-0000-2002",
+          "ok": true
+        },
+        "email": {
+          "expected": "emily.carter@bluefield-grid.example",
+          "got": "emily.carter@bluefield-grid.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "03_mixed",
+      "fields": {
+        "name": {
+          "expected": "이서연",
+          "got": "Seoyeon Lee",
+          "ok": false
+        },
+        "name_en": {
+          "expected": "Seoyeon Lee",
+          "got": "Seoyeon Lee",
+          "ok": true
+        },
+        "company": {
+          "expected": "미래전력연구원",
+          "got": "미래전력연구원",
+          "ok": true
+        },
+        "company_en": {
+          "expected": "Future Power Research Institute",
+          "got": "Future Power Research Institute",
+          "ok": true
+        },
+        "department": {
+          "expected": "디지털전환팀",
+          "got": "디지털전환팀",
+          "ok": true
+        },
+        "position": {
+          "expected": "선임연구원",
+          "got": "선임연구원",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-3003",
+          "got": "010-0000-3003",
+          "ok": true
+        },
+        "email": {
+          "expected": "seoyeon.lee@fpri.example",
+          "got": "seoyeon.lee@fpri.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "04_change_before",
+      "fields": {
+        "name": {
+          "expected": "박지훈",
+          "got": "박지훈",
+          "ok": true
+        },
+        "company": {
+          "expected": "그린수소솔루션(주)",
+          "got": "그린수소솔루션(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "사업개발팀",
+          "got": "",
+          "ok": false
+        },
+        "position": {
+          "expected": "과장",
+          "got": "",
+          "ok": false
+        },
+        "mobile": {
+          "expected": "010-0000-4004",
+          "got": "010-0000-4004",
+          "ok": true
+        },
+        "phone": {
+          "expected": "031-000-4004",
+          "got": "031-000-4004",
+          "ok": true
+        },
+        "email": {
+          "expected": "jihoon.park@greenh2.example",
+          "got": "jihoon.park@greenh2.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "05_change_after",
+      "fields": {
+        "name": {
+          "expected": "박지훈",
+          "got": "박지훈",
+          "ok": true
+        },
+        "company": {
+          "expected": "그린수소솔루션(주)",
+          "got": "그린수소솔루션(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "전략기획실",
+          "got": "전략기획실",
+          "ok": true
+        },
+        "position": {
+          "expected": "차장",
+          "got": "차장",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-4004",
+          "got": "010-0000-4004",
+          "ok": true
+        },
+        "phone": {
+          "expected": "031-000-4100",
+          "got": "031-000-4100",
+          "ok": true
+        },
+        "email": {
+          "expected": "jihoon.park@greenh2.example",
+          "got": "jihoon.park@greenh2.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "07_same_name_other",
+      "fields": {
+        "name": {
+          "expected": "김민준",
+          "got": "김민준",
+          "ok": true
+        },
+        "company": {
+          "expected": "동해풍력엔지니어링",
+          "got": "",
+          "ok": false
+        },
+        "department": {
+          "expected": "풍력설계팀",
+          "got": "풍력설계팀",
+          "ok": true
+        },
+        "position": {
+          "expected": "대리",
+          "got": "대리",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-7007",
+          "got": "010-0000-7007",
+          "ok": true
+        },
+        "email": {
+          "expected": "minjun@donghae-wind.example",
+          "got": "minjun@donghae-wind.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "08_moved_before",
+      "fields": {
+        "name": {
+          "expected": "최유나",
+          "got": "",
+          "ok": false
+        },
+        "company": {
+          "expected": "한빛스마트그리드협회",
+          "got": "한빛스마트그리드협회",
+          "ok": true
+        },
+        "department": {
+          "expected": "정책연구팀",
+          "got": "",
+          "ok": false
+        },
+        "title": {
+          "expected": "팀장",
+          "got": "",
+          "ok": false
+        },
+        "mobile": {
+          "expected": "010-0000-8008",
+          "got": "010-0000-8008",
+          "ok": true
+        },
+        "email": {
+          "expected": "yuna.choi@hbsg.example",
+          "got": "yuna.choi@hbsg.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "09_moved_after",
+      "fields": {
+        "name": {
+          "expected": "최유나",
+          "got": "",
+          "ok": false
+        },
+        "company": {
+          "expected": "서해해상풍력(주)",
+          "got": "서해해상풍력(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "대외협력실",
+          "got": "대외협력실",
+          "ok": true
+        },
+        "title": {
+          "expected": "실장",
+          "got": "실장",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-8008",
+          "got": "010-0000-8008",
+          "ok": true
+        },
+        "email": {
+          "expected": "yuna.choi@seohae-wind.example",
+          "got": "yuna.choi@seohae-wind.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "10_contact_changed",
+      "fields": {
+        "name": {
+          "expected": "이서연",
+          "got": "Seoyeon Lee",
+          "ok": false
+        },
+        "mobile": {
+          "expected": "010-0000-3333",
+          "got": "010-0000-3333",
+          "ok": true
+        },
+        "phone": {
+          "expected": "042-000-3030",
+          "got": "042-000-3030",
+          "ok": true
+        },
+        "email": {
+          "expected": "seoyeon.lee@fpri.example",
+          "got": "seoyeon.lee@fpri.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "11_tilted",
+      "fields": {
+        "name": {
+          "expected": "정우진",
+          "got": "정우진",
+          "ok": true
+        },
+        "company": {
+          "expected": "한빛에너지기술(주)",
+          "got": "한빛에너지기술(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "설비진단팀",
+          "got": "설비진단팀",
+          "ok": true
+        },
+        "position": {
+          "expected": "선임",
+          "got": "선임",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-1111",
+          "got": "010-0000-1111",
+          "ok": true
+        },
+        "email": {
+          "expected": "woojin.jung@hanbit-energy.example",
+          "got": "woojin.jung@hanbit-energy.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "12_lowres",
+      "fields": {
+        "name": {
+          "expected": "강하은",
+          "got": "강하은",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-1212",
+          "got": "010-0000-1212",
+          "ok": true
+        },
+        "email": {
+          "expected": "haeun.kang@ecosolar.example",
+          "got": "haeun.kang@ecosolar.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "13_double_front",
+      "fields": {
+        "name": {
+          "expected": "송지아",
+          "got": "송지아",
+          "ok": true
+        },
+        "company": {
+          "expected": "미래에너지재단",
+          "got": "미래에너지재단",
+          "ok": true
+        },
+        "department": {
+          "expected": "국제협력팀",
+          "got": "국제협력팀",
+          "ok": true
+        },
+        "position": {
+          "expected": "매니저",
+          "got": "매니저",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-1313",
+          "got": "010-0000-1313",
+          "ok": true
+        },
+        "email": {
+          "expected": "jia.song@fef.example",
+          "got": "jia.song@fef.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "14_double_back",
+      "fields": {
+        "name": {
+          "expected": "Jia Song",
+          "got": "Jia Song",
+          "ok": true
+        },
+        "company_en": {
+          "expected": "Future Energy Foundation",
+          "got": "Future Energy Foundation",
+          "ok": true
+        },
+        "email": {
+          "expected": "jia.song@fef.example",
+          "got": "jia.song@fef.example",
+          "ok": true
+        }
+      }
+    },
+    {
+      "sample": "06_rescan_of_01",
+      "fields": {
+        "name": {
+          "expected": "김민준",
+          "got": "김민준",
+          "ok": true
+        },
+        "company": {
+          "expected": "한빛에너지기술(주)",
+          "got": "한빛에너지기술(주)",
+          "ok": true
+        },
+        "department": {
+          "expected": "스마트발전사업부",
+          "got": "스마트발전사업부",
+          "ok": true
+        },
+        "position": {
+          "expected": "책임연구원",
+          "got": "책임연구원",
+          "ok": true
+        },
+        "mobile": {
+          "expected": "010-0000-1234",
+          "got": "010-0000-1234",
+          "ok": true
+        },
+        "phone": {
+          "expected": "02-000-1234",
+          "got": "02-000-1234",
+          "ok": true
+        },
+        "fax": {
+          "expected": "02-000-1235",
+          "got": "02-000-1235",
+          "ok": true
+        },
+        "email": {
+          "expected": "minjun.kim@hanbit-energy.example",
+          "got": "minjun.kim@hanbit-energy.example",
+          "ok": true
+        },
+        "website": {
+          "expected": "www.hanbit-energy.example",
+          "got": "www.hanbit-energy.example",
+          "ok": true
+        },
+        "postal_code": {
+          "expected": "04500",
+          "got": "04500",
+          "ok": true
+        }
+      }
+    }
+  ]
+}

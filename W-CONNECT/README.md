@@ -1,66 +1,108 @@
-# W-CONNECT v0.1 — 폐쇄망 명함관리 개발 기준본
+# W-CONNECT v1.0 — 사내 AI 명함·업무 인맥관리 플랫폼
 
-## Windows / VS Code
+> 2026 AI 리더스 아카데미 바이브 코딩 페스타 출품작 · **배포 주소: `Local`** (사내 PC에서 127.0.0.1로만 실행)
 
-```powershell
-code .
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-$env:DEMO_PASSWORD = Read-Host '개발용 비밀번호'
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
+받은 명함을 **사내 PC 안에서** 촬영·스캔 → 로컬 OCR 인식 → 필드별 근거 확인 → 중복·동일인·소속변경 판별 → 버전 저장하고,
+**개인/부서/전사/선택 공유**와 **필드 단위 공개 설정**으로 업무 인맥을 안전하게 공유·검색·인수인계하는 웹 서비스입니다.
+외부 AI API·CDN·텔레메트리를 사용하지 않으며, 모든 데이터는 로컬 DB와 로컬 폴더에만 저장됩니다.
+
+![대시보드](docs/screenshots/02_dashboard.png)
+
+## 1. 실행 환경
+
+| 항목 | 요구 사항 (검증한 환경) |
+|---|---|
+| OS | Windows 10/11 (검증: Windows 11 Enterprise 10.0.26100), Linux x86_64 (Rocky/Ubuntu, 스크립트 제공·미검증) |
+| Python | 휴대용 패키지: **설치 불필요**(동봉). 소스 실행: **3.12** (검증: 3.12.10, python.org 설치본) |
+| 브라우저 | Microsoft Edge / Chrome 최신판 (검증: Edge, 데스크톱·모바일 폭 390px) |
+| 디스크·메모리 | 약 600 MB(가상환경 + OCR 모델 13 MB), RAM 2 GB 이상 |
+| 네트워크 | **최초 1회만** 패키지·OCR 모델 내려받기(인터넷 또는 내부 저장소). 이후 완전 오프라인 실행 |
+| 포트 | `127.0.0.1:8000` (외부 접속 불가) |
+| 불필요 | Node.js, Docker, GPU, 외부 클라우드 계정 |
+
+## 2. 설치·실행 (DEMO MODE, 명령 1개 · Docker 불필요)
+
+**방법 A — 휴대용 패키지 (Python 설치 불필요, 권장)**: `W-CONNECT-v1.0-portable-win64.zip`을 풀고 `start-demo.cmd` 더블클릭.
+Python 3.12(공식 embeddable)·패키지·OCR 모델이 동봉되어 **설치·인터넷·관리자 권한 없이** 실행됩니다. 패키지 생성: `py -3.12 scripts\build_portable.py`
+
+**방법 B — 소스 ZIP/저장소 (Python 3.12 필요)**: 최초 실행 시 가상환경·패키지·OCR 모델을 자동 준비합니다.
+
+```bat
+rem Windows: 탐색기에서 start-demo.cmd 더블클릭, 또는 명령 프롬프트(cmd)에서
+start-demo.cmd
 ```
-
-http://127.0.0.1:8000 접속(127.0.0.1 전용, 외부 접속 불가). 계정 demo, demo2 (동일 부서), demo3 (다른 부서). 위에서 입력한 개발용 비밀번호 사용. 기본 DB는 SQLite. 실제 개인정보 입력 금지. 개발 환경에서만 사용.
-
-## Docker / PostgreSQL
-
-`.env.example`을 `.env`로 복사하고 DB_PASSWORD, DEMO_PASSWORD, SESSION_SECRET을 독립적인 임의 값으로 변경한다. DB_PASSWORD는 URL에 안전한 영숫자로 설정한다.
-
+> **PowerShell을 쓰지 않습니다.** `.ps1`·`-ExecutionPolicy Bypass`·인라인 스크립트는 기관 백신(EDR)의 fileless 탐지 대상이므로,
+> Windows 실행기는 `start-demo.cmd` → `scripts/demo.py`(파일) 실행만 사용합니다.
 ```sh
-docker compose up -d --build
-docker compose logs -f web
+# Linux
+./start-demo.sh
 ```
 
-http://127.0.0.1:8000 접속(호스트 포트는 compose.yaml에서 127.0.0.1에만 공개). Docker 및 PostgreSQL 실환경 테스트는 미수행. 초기 빌드에는 패키지 및 이미지 반입이 필요하다.
+실행기(`scripts/demo.py`)가 순서대로 수행합니다: 환경 점검 → `.venv` 생성 → `requirements.txt` 설치 → OCR 모델 확인(없으면 SHA-256 검증 후 내려받기)
+→ 가상 데이터로 DB 생성 → 서버 시작. 브라우저에서 **http://127.0.0.1:8000** 접속.
 
-## 폐쇄망 반입
+| 옵션 | 의미 |
+|---|---|
+| `--reset` | 데모 데이터를 처음 상태로 초기화 후 실행 |
+| `--port 8010` | 포트 변경 |
+| `--no-install` | 패키지 설치 단계 생략(재실행 시 빠름) |
+| `--check` | 점검·설치만 하고 서버는 띄우지 않음 |
 
-승인된 인터넷 연결 빌드 환경에서 의존성 검토, 취약점 검사, 이미지 빌드를 수행한 다음 아래 명령으로 반입 파일을 생성한다.
+### 시연 계정 (모두 가상 인물, 비밀번호 `Wconnect-demo-2026!`)
 
-```sh
-docker compose build
-docker compose pull db
-docker compose config --images
-docker save -o wconnect-images.tar w-connect-web postgres:16
-sha256sum wconnect-images.tar > wconnect-images.tar.sha256
+| 계정 | 이름 | 부서 | 역할 |
+|---|---|---|---|
+| `admin` | 시스템관리자 | 경영지원부 | 관리자(사용자·감사·정책). **타인 비공개 명함은 관리자도 못 봄** |
+| `ax_a` | 김하늘 | AX추진부 | 일반 사용자 A (명함 소유자) |
+| `ax_b` | 이도윤 | AX추진부 | 일반 사용자 B (같은 부서 → 부서 공유 조회 가능) |
+| `other_c` | 박서준 | 대외협력부 | 일반 사용자 C (다른 부서 → 비공개·부서 공유 접근 차단) |
+
+샘플 명함: `samples/cards/` (가상 명함 14장 + 2쪽 PDF, 정답은 `samples/manifest.json`). **실제 개인정보를 입력하지 마십시오.**
+5분 시연 순서는 [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md) 참고.
+
+### 오프라인(폐쇄망) PC
+인터넷이 되는 PC에서 `pip download -r requirements.txt -d wheels`와 OCR 모델 파일을 받아 반입한 뒤
+`pip install --no-index --find-links wheels -r requirements.txt`, `python scripts/fetch_models.py --from <모델파일>` 실행.
+자세한 절차: [docs/OFFLINE_DEPLOYMENT.md](docs/OFFLINE_DEPLOYMENT.md)
+
+## 3. 주요 기능
+
+- **명함 등록**: JPG/PNG/WebP/PDF(다중 쪽) 업로드·드래그·카메라 촬영(모바일), 다중 일괄 대기열, 앞/뒷면, 자동 외곽 검출·원근 보정·기울기 보정·회전·자르기, 품질 경고
+- **로컬 OCR**: PaddleOCR PP-OCRv5 한국어 모델(ONNX)을 PC에서 실행. 필드별 **근거 줄·신뢰도·추출 방식** 표시, 사용자 검토 후 저장
+- **중복·동일인**: 파일 해시/지각 해시/이메일/전화/이름+기관으로 `완전 중복 / 동일인·같은 정보 / 동일인·정보 변경 / 소속 변경 / 유사 인물` 판별 → 새 버전·별도 저장·인물 연결·건너뛰기 선택, 병합·**병합 취소**
+- **버전·변경 이력**: 명함 정보는 버전으로 쌓이고 필드 단위 변경 이력(승진·이동)을 보존, 이전 버전 복원
+- **공유·권한**: PRIVATE / DEPARTMENT / ORGANIZATION / SELECTED + 필드 그룹별 공개(휴대전화·원본 이미지·업무메모는 기본 비공개), 공유 사유 필수, 서버에서 필드 필터링
+- **검색**: 초성(ㄱㄴㄷ)·부분일치·오타 허용·필터·정렬, **AI 검색**(자연어 → 조건 해석 → 권한 내 결과와 근거 제시, 내부 vLLM 연결 시 재순위)
+- **AI 도우미**: 모든 화면 오른쪽에서 여는 대화형 패널. 질문하면 권한 범위 결과를 근거·명함 링크와 함께 답변(대화는 메모리에만, 저장하지 않음)
+- **업무 인맥**: 교류 기록(회의·통화·행사), 인물/기관 보기, 관계망 그래프, 즐겨찾기·태그, 대시보드
+- **인수인계**: 명함 묶음을 후임자에게 이관 요청 → 수락 시 사본 생성(원 소유자 데이터 보존)
+- **관리자**: 사용자·부서·세션·잠금 해제·임시 비밀번호, 감사 로그 검색, 전사 공유 정책, 보존기간·파기, 시스템 상태
+- **UI**: 반응형(모바일 슬라이드 메뉴), 다크 모드, 키보드 탐색·스킵 링크·ARIA, 빌드 도구 없는 순수 ES 모듈
+
+## 4. 테스트
+
+```bat
+..venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q            # API·권한·보안·OCR·스크립트 + 브라우저 E2E(설치된 Edge 사용)
+.\.venv\Scripts\python.exe scripts\ocr_eval.py     # 가상 명함 OCR 필드 정확도 측정 → docs/OCR_EVAL.json
 ```
+결과와 미검증 항목: [docs/TEST_REPORT.md](docs/TEST_REPORT.md)
 
-실제 빌드 이미지 이름이 다른 경우 `docker compose config --images` 결과 사용. 승인된 반입 절차 후 폐쇄망에서:
+## 5. 운영(ENTERPRISE MODE)
 
-```sh
-sha256sum -c wconnect-images.tar.sha256
-docker load -i wconnect-images.tar
-docker compose up -d --no-build --pull never
-```
+`APP_MODE=production`에서는 SQLite·데모 계정·비보안 쿠키·HTTP 주소를 **기동 단계에서 차단**합니다. PostgreSQL + Alembic + NGINX(TLS) + 선택적 vLLM + 리버스 프록시 SSO 헤더 연동.
+[docs/INSTALL_ENTERPRISE.md](docs/INSTALL_ENTERPRISE.md) (Docker/PostgreSQL 구성은 **미검증**: 개발 PC에 Docker 없음)
 
-## OCR 계약
+## 6. 문서
 
-OCR_INTERNAL_URL은 승인된 내부 HTTP(S) 엔드포인트 전체 주소. multipart 필드 `file`에 JPEG를 전달한다. 응답은 `{"lines":[{"text":"홍길동","confidence":0.95}]}`. 실제 PaddleOCR 서버는 별도 구축/연결해야 한다. LLM_INTERNAL_URL은 내부 OpenAI 호환 `/v1/chat/completions` 전체 주소이며 LLM_MODEL을 설정한다. LLM 추출값은 OCR 원문에 존재하는 문자열만 채택한다. OCR 미설정 시 503을 표시하고 직접 입력 가능하다. 실제 모델 테스트 미수행.
+| 문서 | 내용 |
+|---|---|
+| [SUBMISSION.md](SUBMISSION.md) · [docs/FESTA_SUBMISSION.md](docs/FESTA_SUBMISSION.md) | 페스타 제출 요약 |
+| [docs/USER_GUIDE.md](docs/USER_GUIDE.md) · [docs/ADMIN_GUIDE.md](docs/ADMIN_GUIDE.md) · [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md) | 사용·관리·시연 |
+| [docs/INSTALL_WINDOWS.md](docs/INSTALL_WINDOWS.md) · [docs/INSTALL_LINUX.md](docs/INSTALL_LINUX.md) · [docs/INSTALL_ENTERPRISE.md](docs/INSTALL_ENTERPRISE.md) · [docs/OFFLINE_DEPLOYMENT.md](docs/OFFLINE_DEPLOYMENT.md) | 설치 |
+| [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) · [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [docs/DATABASE.md](docs/DATABASE.md) · [docs/API_SPEC.md](docs/API_SPEC.md) | 설계 |
+| [docs/FEATURE_MATRIX.md](docs/FEATURE_MATRIX.md) · [docs/TEST_REPORT.md](docs/TEST_REPORT.md) · [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md) | 구현 상태·검증 |
+| [SECURITY.md](SECURITY.md) · [docs/PRIVACY_SECURITY.md](docs/PRIVACY_SECURITY.md) | 보안·개인정보 |
 
-## 테스트
-
-```sh
-python -m pip install pytest
-python -m pytest -q
-```
-
-통합 시나리오 1건 통과: 인증, 등록, 이미지 보호, OCR 미설정, 개인/부서 접근제어, 비공개 전화 검색 차단, 타인 수정 차단, 중복 후보, 버전 충돌, 접촉 기록, 삭제. SQLite 및 설치된 라이브러리 환경에서 실행했다. 고정 버전 전체의 재설치 검증은 미수행.
-
-## 구현 범위 및 운영 금지 조건
-
-현재 개발 기준본이며 운영 승인 제품이 아니다. 사용자별 명함 모델로 격리하고, 중복 후보는 본인 명함에 한정한다. 전사 인물 마스터 및 병합/복구는 후속 단계. 이미지 파일은 EXIF 제거 후 JPEG로 재인코딩하며 원본 바이트는 보관하지 않는다. JPG/PNG/WebP만 지원한다. 앞뒷면, PDF, HEIC, 일괄 등록, 자동 스캐너 연결은 미구현. 모바일은 반응형 웹의 파일 입력으로 촬영 가능하며 Flutter 앱은 미구현.
-
-운영 전 SSO, 세션 폐기, 계정 잠금, 요청 제한, TLS/내부 CA, DB 마이그레이션, 저장 암호화, 이미지 파기 및 고아 파일 정리, 백업/복구, 보존 정책, 감사로그 관리자 UI, 동시 수정 잠금, 공유 정책 검증, 페이지네이션/검색 인덱스, 취약점 검사 및 PostgreSQL 통합 테스트 필수. 현재 삭제는 명함/버전/접촉 레코드 삭제이며 이미지 파일 및 감사 기록은 별도로 남는다. 전사 공유는 기본 비활성화. 실제 사내 보안 및 개인정보 정책을 확인하기 전 활성화하지 말 것.
-
-## 페스타 제출 보완판
-`start-demo.ps1`은 Windows 로컬 시연 전용이다. Python 3.12 및 Tesseract(eng, kor)를 사전 설치한다. Tesseract가 PATH에 없으면 TESSERACT_CMD를 지정한다. `LOCAL_OCR=true` 설정 시 내부 OCR URL이 없으면 실제 로컬 OCR을 실행한다. 샘플은 `samples/sample-card.png`. OCR은 라벨 기반 필드와 연락처를 추출하며 결과 검토가 필수다. 기본 테스트에서 OCR 미설정 503을 확인하고 별도 테스트에서 실제 영어 OCR을 검증한다. `SUBMISSION.md` 및 `docs/PRODUCTION_GATES.md` 참조. 이 보완판 역시 운영 승인 제품은 아니다.
+## 7. 라이선스
+[LICENSE](LICENSE) 참고(기관 내부 사용, 제3자 구성요소 고지 포함).

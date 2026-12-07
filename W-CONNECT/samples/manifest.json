@@ -1,0 +1,164 @@
+{
+  "01_kr_basic": {
+    "file": "cards/01_kr_basic.png",
+    "expect": {
+      "name": "김민준",
+      "company": "한빛에너지기술(주)",
+      "department": "스마트발전사업부",
+      "position": "책임연구원",
+      "mobile": "010-0000-1234",
+      "phone": "02-000-1234",
+      "fax": "02-000-1235",
+      "email": "minjun.kim@hanbit-energy.example",
+      "website": "www.hanbit-energy.example",
+      "postal_code": "04500"
+    }
+  },
+  "02_en_basic": {
+    "file": "cards/02_en_basic.png",
+    "expect": {
+      "name": "Emily Carter",
+      "company_en": "Bluefield Grid Solutions Inc.",
+      "position": "Senior Manager",
+      "department": "Business Development",
+      "mobile": "+82 10-0000-2002",
+      "email": "emily.carter@bluefield-grid.example"
+    }
+  },
+  "03_mixed": {
+    "file": "cards/03_mixed.png",
+    "expect": {
+      "name": "이서연",
+      "name_en": "Seoyeon Lee",
+      "company": "미래전력연구원",
+      "company_en": "Future Power Research Institute",
+      "department": "디지털전환팀",
+      "position": "선임연구원",
+      "mobile": "010-0000-3003",
+      "email": "seoyeon.lee@fpri.example"
+    }
+  },
+  "04_change_before": {
+    "file": "cards/04_change_before.png",
+    "expect": {
+      "name": "박지훈",
+      "company": "그린수소솔루션(주)",
+      "department": "사업개발팀",
+      "position": "과장",
+      "mobile": "010-0000-4004",
+      "phone": "031-000-4004",
+      "email": "jihoon.park@greenh2.example"
+    }
+  },
+  "05_change_after": {
+    "file": "cards/05_change_after.png",
+    "expect": {
+      "name": "박지훈",
+      "company": "그린수소솔루션(주)",
+      "department": "전략기획실",
+      "position": "차장",
+      "mobile": "010-0000-4004",
+      "phone": "031-000-4100",
+      "email": "jihoon.park@greenh2.example"
+    }
+  },
+  "07_same_name_other": {
+    "file": "cards/07_same_name_other.png",
+    "expect": {
+      "name": "김민준",
+      "company": "동해풍력엔지니어링",
+      "department": "풍력설계팀",
+      "position": "대리",
+      "mobile": "010-0000-7007",
+      "email": "minjun@donghae-wind.example"
+    }
+  },
+  "08_moved_before": {
+    "file": "cards/08_moved_before.png",
+    "expect": {
+      "name": "최유나",
+      "company": "한빛스마트그리드협회",
+      "department": "정책연구팀",
+      "title": "팀장",
+      "mobile": "010-0000-8008",
+      "email": "yuna.choi@hbsg.example"
+    }
+  },
+  "09_moved_after": {
+    "file": "cards/09_moved_after.png",
+    "expect": {
+      "name": "최유나",
+      "company": "서해해상풍력(주)",
+      "department": "대외협력실",
+      "title": "실장",
+      "mobile": "010-0000-8008",
+      "email": "yuna.choi@seohae-wind.example"
+    }
+  },
+  "10_contact_changed": {
+    "file": "cards/10_contact_changed.png",
+    "expect": {
+      "name": "이서연",
+      "mobile": "010-0000-3333",
+      "phone": "042-000-3030",
+      "email": "seoyeon.lee@fpri.example"
+    }
+  },
+  "11_tilted": {
+    "file": "cards/11_tilted.png",
+    "expect": {
+      "name": "정우진",
+      "company": "한빛에너지기술(주)",
+      "department": "설비진단팀",
+      "position": "선임",
+      "mobile": "010-0000-1111",
+      "email": "woojin.jung@hanbit-energy.example"
+    }
+  },
+  "12_lowres": {
+    "file": "cards/12_lowres.png",
+    "expect": {
+      "name": "강하은",
+      "mobile": "010-0000-1212",
+      "email": "haeun.kang@ecosolar.example"
+    }
+  },
+  "13_double_front": {
+    "file": "cards/13_double_front.png",
+    "expect": {
+      "name": "송지아",
+      "company": "미래에너지재단",
+      "department": "국제협력팀",
+      "position": "매니저",
+      "mobile": "010-0000-1313",
+      "email": "jia.song@fef.example"
+    }
+  },
+  "14_double_back": {
+    "file": "cards/14_double_back.png",
+    "expect": {
+      "name": "Jia Song",
+      "company_en": "Future Energy Foundation",
+      "email": "jia.song@fef.example"
+    }
+  },
+  "06_rescan_of_01": {
+    "file": "cards/06_rescan_of_01.png",
+    "expect": {
+      "name": "김민준",
+      "company": "한빛에너지기술(주)",
+      "department": "스마트발전사업부",
+      "position": "책임연구원",
+      "mobile": "010-0000-1234",
+      "phone": "02-000-1234",
+      "fax": "02-000-1235",
+      "email": "minjun.kim@hanbit-energy.example",
+      "website": "www.hanbit-energy.example",
+      "postal_code": "04500"
+    }
+  },
+  "15_scan_two_pages": {
+    "file": "cards/15_scan_two_pages.pdf",
+    "pages": 2
+  }
+}

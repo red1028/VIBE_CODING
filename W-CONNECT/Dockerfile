@@ -1,12 +1,17 @@
+# W-CONNECT ENTERPRISE 이미지 (NOT TESTED: 개발 PC에 Docker 미설치)
 FROM python:3.12-slim
 WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt && useradd -u 10001 -m appuser && mkdir /app/data && chown appuser /app/data
+RUN pip install --no-cache-dir -r requirements.txt && useradd -u 10001 -m appuser && mkdir -p /app/data && chown appuser /app/data
 COPY app app
 COPY static static
+COPY scripts scripts
+# OCR 모델은 빌드 전에 scripts/fetch_models.py 로 models/ocr 에 반입해 둔다(오프라인 빌드)
+COPY models models
 USER appuser
-ENV DATA_DIR=/app/data
+ENV DATA_DIR=/app/data APP_MODE=production
 EXPOSE 8000
-# 컨테이너 내부 바인딩은 0.0.0.0이어야 포트 전달이 됨. 호스트 공개는 compose.yaml의 '127.0.0.1:8000:8000'으로 127.0.0.1에만 제한.
-# docker run 시에도 반드시 -p 127.0.0.1:8000:8000 형태로 실행할 것(-p 8000:8000 금지).
-CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000"]
+HEALTHCHECK --interval=30s --timeout=5s CMD ["python", "scripts/healthcheck.py"]
+# 컨테이너 내부는 0.0.0.0 바인딩(포트 전달용). 호스트 공개는 compose의 127.0.0.1 바인딩 + NGINX(TLS)로만.
+CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","8000","--proxy-headers","--forwarded-allow-ips","*"]

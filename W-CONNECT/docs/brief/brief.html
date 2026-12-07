@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>W-CONNECT 설명자료</title>
+<link rel="stylesheet" href="brief.css">
+</head>
+<body>
+
+<section class="page">
+  <header class="hero">
+    <div class="brand"><span class="logo">W</span><div><b>W-CONNECT</b><small>한국서부발전 · 2026 AI 리더스 아카데미 바이브 코딩 페스타</small></div></div>
+    <h1>AI 기반 사내 업무 인맥·명함관리 플랫폼</h1>
+    <p class="lead">받은 명함을 <b>사내 PC 안에서</b> 인식·검토·저장하고, 필요한 사람에게 <b>필요한 항목만</b> 공유해 업무 인맥을 조직의 자산으로 이어갑니다. 외부 AI API·클라우드로 데이터가 나가지 않습니다.</p>
+    <div class="chips"><span>배포 주소: Local</span><span>Windows · Python 설치 불필요(휴대용)</span><span>v1.0.0</span><span>자동 테스트 56/56 통과</span></div>
+  </header>
+
+  <h2>1. 문제 인식</h2>
+  <div class="grid3">
+    <div class="card"><h3>흩어진 명함</h3><p>회의·행사에서 받은 명함이 개인 서랍과 휴대전화에 흩어져, 동료가 이미 아는 협력기관 담당자도 찾을 수 없습니다.</p></div>
+    <div class="card"><h3>낡는 정보, 끊기는 인맥</h3><p>상대의 승진·이동으로 정보가 낡고, 인사이동 때 연락처와 "누구와 무엇을 협의했는지"가 사라집니다.</p></div>
+    <div class="card"><h3>외부 앱의 위험</h3><p>상용 명함 앱은 명함 속 개인정보를 외부 서버로 보내 공공기관 업무에 쓰기 어렵고, 기관이 통제·감사할 수 없습니다.</p></div>
+  </div>
+
+  <h2>2. 개선된 업무 흐름</h2>
+  <ol class="flow">
+    <li><b>촬영·스캔</b><span>여러 장·PDF</span></li>
+    <li><b>자동 보정</b><span>외곽·기울기</span></li>
+    <li><b>로컬 OCR</b><span>필드별 근거</span></li>
+    <li><b>사람 검토</b><span>원본 대조</span></li>
+    <li><b>중복 판별</b><span>5종 분류</span></li>
+    <li><b>버전 저장</b><span>변경 이력</span></li>
+    <li><b>범위 공유</b><span>항목·사유</span></li>
+    <li><b>검색·인계</b><span>AI 검색</span></li>
+  </ol>
+
+  <figure class="shot wide"><img src="../screenshots/02_dashboard.png" alt="대시보드"><figcaption>통합 대시보드 — 내 권한 범위 안의 명함·기관·최근 변경·후속 조치만 집계</figcaption></figure>
+</section>
+
+<section class="page">
+  <h2>3. 핵심 기능 ① 등록 — 로컬 OCR과 근거 기반 검토</h2>
+  <div class="split">
+    <figure class="shot"><img src="../screenshots/03_register_ocr.png" alt="OCR 결과"><figcaption>OCR 원문 줄·신뢰도와 필드별 근거 배지. 놓친 값은 원본을 보고 보완</figcaption></figure>
+    <ul class="points">
+      <li><b>PC 안에서 OCR</b> — PaddleOCR PP-OCRv5 한국어 모델(ONNX)을 CPU로 실행. 모델은 SHA-256 검증 후 설치, 폐쇄망 반입 지원</li>
+      <li><b>자동 보정</b> — 명함 외곽 검출, 원근·기울기 보정, 회전·자르기, 밝기·선명도 품질 경고</li>
+      <li><b>근거 표시</b> — 이름·기관·전화 등 필드마다 "어느 줄에서 어떤 방식으로 읽었는지"와 신뢰도</li>
+      <li><b>사람이 확정</b> — OCR 결과를 그대로 저장하지 않고 검토 후 저장. 내부 LLM을 연결해도 <b>OCR 원문에 없는 값은 버림</b></li>
+      <li>JPG·PNG·WebP·PDF(여러 쪽), 다건 대기열, 앞/뒷면, 모바일 카메라</li>
+    </ul>
+  </div>
+
+  <h2>4. 핵심 기능 ② 중복·동일인 판별과 변경 이력</h2>
+  <div class="split rev">
+    <ul class="points">
+      <li><b>5종 판별</b> — 완전 중복 / 동일인·같은 정보 / <b>동일인·정보 변경</b> / 소속 변경 / 유사 인물(동명이인)</li>
+      <li><b>판단 근거 제시</b> — 이미지 지각 해시, 이름·휴대전화·이메일·기관명(정규화) 일치 여부와 항목별 기존→신규 비교</li>
+      <li><b>처리 선택</b> — 새 버전으로 갱신 · 별도 저장 · 같은 인물로 연결 · 등록 안 함. 병합과 <b>병합 취소</b></li>
+      <li><b>버전·이력</b> — "직급: 과장 → 차장"처럼 필드 단위 변경 이력 보존, 이전 버전 복원</li>
+      <li>내가 볼 수 없는 명함은 중복 후보에도 나타나지 않음</li>
+    </ul>
+    <figure class="shot"><img src="../screenshots/05_duplicate_changed.png" alt="동일인 정보 변경"><figcaption>같은 사람의 새 명함 → "동일 인물 · 정보 변경", 부서·직급·전화 변경 비교</figcaption></figure>
+  </div>
+  <figure class="shot wide short"><img src="../screenshots/06_card_detail_versions.png" alt="변경 이력"><figcaption>명함 상세 — 버전·변경 이력 타임라인</figcaption></figure>
+</section>
+
+<section class="page">
+  <h2>5. 핵심 기능 ③ 공유·권한 — 필요한 사람에게 필요한 항목만</h2>
+  <table class="tbl">
+    <tr><th>공개 범위</th><th>볼 수 있는 사람</th><th>검증</th></tr>
+    <tr><td>비공개(기본)</td><td>소유자만. <b>관리자도 열람 불가</b></td><td>자동 테스트</td></tr>
+    <tr><td>부서 공유</td><td>소유자의 <b>현재</b> 부서원 — 부서 이동 시 즉시 재평가</td><td>자동 테스트</td></tr>
+    <tr><td>전사 공유</td><td>전 직원 — 관리자 정책으로 허용할 때만</td><td>자동 테스트</td></tr>
+    <tr><td>선택 공유</td><td>지정한 사람(편집 권한 부여 가능)</td><td>자동 테스트</td></tr>
+  </table>
+  <p class="note">공유할 때 9개 항목 묶음을 고르며 <b>휴대전화·원본 이미지·업무 메모·교류 기록은 기본 비공개</b>입니다. 공유 사유는 필수이고 감사 로그에 남습니다. 숨긴 항목은 화면이 아니라 <b>서버에서 제거</b>되어 전송되지 않습니다.</p>
+  <div class="grid3 shots">
+    <figure class="shot"><img src="../screenshots/07_share_dialog.png" alt="공유 설정"><figcaption>공유 설정 — 범위·항목·사유</figcaption></figure>
+    <figure class="shot"><img src="../screenshots/08_shared_view_ax_b.png" alt="같은 부서 조회"><figcaption>같은 부서 동료 — 조회 가능, 휴대전화 숨김</figcaption></figure>
+    <figure class="shot"><img src="../screenshots/09_blocked_other_c.png" alt="타 부서 차단"><figcaption>다른 부서 — 차단, 존재 여부도 숨김</figcaption></figure>
+  </div>
+
+  <h2>6. 핵심 기능 ④ AI 검색·업무 인맥·관리</h2>
+  <div class="split">
+    <figure class="shot"><img src="../screenshots/10_ai_search.png" alt="AI 검색"><figcaption>AI 검색 — 질문 해석 조건, 결과별 근거, 기관별 정리</figcaption></figure>
+    <ul class="points">
+      <li><b>AI 검색</b> — "최근 2년간 데이터 관련 업무협의를 진행한 기관 담당자" 같은 문장을 분야·기간·변경·교류 조건으로 해석. 권한 있는 명함만 대상</li>
+      <li><b>AI 도우미</b> — 모든 화면 오른쪽 패널에서 대화형으로 질문, 근거·명함 링크로 답변</li>
+      <li><b>통합 검색</b> — 초성(ㅇㅈㅎ), 1~2자 오타 허용, 태그·기관·기간 필터</li>
+      <li><b>업무 인맥</b> — 교류 기록, 인물·기관 보기, 관계망 그래프, 즐겨찾기·태그</li>
+      <li><b>인수인계</b> — 후임자가 수락하면 후임자 소유 사본 생성(원본 보존)</li>
+      <li><b>관리자</b> — 사용자·부서·세션·임시 비밀번호·감사 로그·보존기간 파기</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page">
+  <h2>7. 구현 기술 및 보안</h2>
+  <div class="arch">
+    <div class="layer"><b>브라우저</b><span>빌드 없는 ES 모듈 UI · 반응형 · 다크 모드 · 키보드 접근</span></div>
+    <div class="arrow">▼ 127.0.0.1 (운영: NGINX TLS · SSO 게이트웨이 헤더)</div>
+    <div class="layer main"><b>FastAPI 서버</b><span>요청 제한 → CSRF → 크기 제한 → 보안 헤더 · 서버 측 권한·항목 필터 · 감사 로그</span>
+      <div class="mods"><i>OpenCV 전처리</i><i>PP-OCRv5 ONNX OCR</i><i>규칙 추출+근거</i><i>중복 판별</i><i>자연어 질의 해석</i><i>내부 vLLM(선택)</i></div></div>
+    <div class="arrow">▼</div>
+    <div class="layer"><b>SQLite(데모) / PostgreSQL(운영) + Alembic</b><span>인물–명함–버전 분리 · 이미지는 로컬 폴더(무작위 파일명)</span></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>개인정보 보호</h3><ul>
+      <li>외부 전송 없음: 외부 AI API·CDN·폰트·텔레메트리 없음, CSP <code>default-src 'self'</code></li>
+      <li>최소 공개 기본값, 권한 없는 명함은 404(존재 비노출)</li>
+      <li>공유 사유 필수, 보존기간 파기, 삭제 시 이미지 즉시 파기</li></ul></div>
+    <div class="card"><h3>보안</h3><ul>
+      <li>서버 세션(해시 저장)·유휴 60분/절대 8시간, 5회 실패 잠금</li>
+      <li>CSRF 방어, 업로드 위조·압축 폭탄·경로 조작 차단</li>
+      <li>운영 모드에서 SQLite·데모 계정·HTTP 설정 시 <b>기동 거부</b></li></ul></div>
+  </div>
+
+  <h2>8. 실제 테스트 결과 <small>2026-12-07 · Windows 11 · Python 3.12.10 · Edge</small></h2>
+  <div class="kpis">
+    <div><b>56/56</b><span>자동 테스트 통과<br>(실패 0)</span></div>
+    <div><b>45</b><span>API·권한·보안·OCR<br>통합 테스트</span></div>
+    <div><b>6</b><span>브라우저 E2E<br>(전 메뉴·시연·AI 도우미·모바일·다크·키보드)</span></div>
+    <div><b>89.8%</b><span>OCR 필드 일치율<br>가상 명함 14장 88필드</span></div>
+  </div>
+  <p class="note">OCR 수치는 <b>가상(합성) 명함 기준</b>이며 실제 명함 정확도는 측정하지 않았습니다. 시간 절감 등 정량 효과도 아직 측정하지 않았습니다.
+  <b>미검증(NOT TESTED)</b>: Docker·PostgreSQL 실행, Linux 실기, 실제 SSO·vLLM 연동, 부하 시험, 스크린리더 실사용.</p>
+  <div class="grid3 shots mob">
+    <figure class="shot"><img src="../screenshots/13_dark_mode.png" alt="다크 모드"><figcaption>다크 모드</figcaption></figure>
+    <figure class="shot tall"><img src="../screenshots/11_mobile_dashboard.png" alt="모바일"><figcaption>모바일(390px)</figcaption></figure>
+    <figure class="shot"><img src="../screenshots/15_admin_audit.png" alt="감사 로그"><figcaption>관리자 감사 로그</figcaption></figure>
+  </div>
+</section>
+
+<section class="page">
+  <h2>9. 설치 및 실행 (명령 1개)</h2>
+  <div class="grid2">
+    <div class="card"><h3>실행 환경</h3><ul>
+      <li>Windows 10/11 (검증: Windows 11), Linux 스크립트 제공</li>
+      <li>휴대용 패키지: Python·패키지·OCR 모델 동봉 → 설치·인터넷 불필요. 소스 실행은 Python 3.12</li>
+      <li>Edge/Chrome — Node·Docker·GPU 불필요</li>
+      <li>소스 실행은 최초 1회만 패키지·모델 내려받기, 이후 오프라인</li>
+      <li>127.0.0.1:8000 전용(외부 접속 불가)</li></ul></div>
+    <div class="card"><h3>실행</h3><ol>
+      <li>휴대용 패키지(또는 소스 ZIP) 압축 해제</li>
+      <li><code>start-demo.cmd</code> 더블클릭 (Linux: <code>./start-demo.sh</code>)</li>
+      <li>http://127.0.0.1:8000 접속</li>
+      <li>계정 <code>admin</code> · <code>ax_a</code> · <code>ax_b</code> · <code>other_c</code><br>비밀번호 <code>Wconnect-demo-2026!</code></li></ol>
+      <p class="small">PowerShell을 쓰지 않아 기관 백신의 fileless 탐지를 피합니다. <code>--reset</code>으로 데모 초기화.</p></div>
+  </div>
+
+  <h2>10. 5분 시연 순서</h2>
+  <table class="tbl demo">
+    <tr><th>시간</th><th>계정</th><th>동작 → 보여줄 점</th></tr>
+    <tr><td>0:00</td><td>ax_a</td><td>대시보드 → 권한 범위 집계</td></tr>
+    <tr><td>0:30</td><td>ax_a</td><td>명함 등록 <code>04_change_before.png</code> → OCR, 근거 배지 → 빠진 값 보완 → 저장</td></tr>
+    <tr><td>1:40</td><td>ax_a</td><td>같은 파일 재등록 → <b>완전 중복</b>, 등록 안 함</td></tr>
+    <tr><td>2:05</td><td>ax_a</td><td><code>05_change_after.png</code> → <b>동일 인물·정보 변경</b> → v2 갱신 → 변경 이력</td></tr>
+    <tr><td>2:55</td><td>ax_a</td><td>부서 공유(사유 입력) → 교류 기록 등록</td></tr>
+    <tr><td>3:40</td><td>ax_b</td><td>같은 부서 → 조회 가능, 휴대전화 숨김</td></tr>
+    <tr><td>4:05</td><td>other_c</td><td>다른 부서 → 차단 / AI 검색 "신재생에너지 분야"</td></tr>
+    <tr><td>4:40</td><td>admin</td><td>감사 로그 — 관리자도 비공개 명함은 못 봄</td></tr>
+  </table>
+  <p class="small">위 흐름은 브라우저 자동 테스트로 매번 재현·검증됩니다(<code>tests/e2e/test_ui.py</code>).</p>
+
+  <h2>11. 확산 가능성 · 기대효과 · 남은 과제</h2>
+  <div class="grid3">
+    <div class="card"><h3>확산</h3><p>대외협력·구매·연구개발 부서부터 적용, 설치형이라 다른 공공기관·지자체 폐쇄망에도 이식. 기관명·색상은 환경변수, 인증은 SSO 헤더, 내부 LLM은 연결만.</p></div>
+    <div class="card"><h3>기대효과(정성)</h3><p>업무 연락처를 기관 통제 환경에 보관, 동료 인맥을 권한 범위에서 활용, 승진·이동 이력과 교류 맥락의 승계. 도입 후 등록·검색·인계 건수로 측정 예정.</p></div>
+    <div class="card"><h3>남은 과제</h3><p>사내 SSO(SAML/OIDC)·인사 DB 연계, 저장 데이터 암호화, PostgreSQL 실운영 검증, 개인정보 처리 근거·보존기간 확정, 기관 보안성 검토.</p></div>
+  </div>
+</section>
+</body>
+</html>

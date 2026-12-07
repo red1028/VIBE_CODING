@@ -1,0 +1,19 @@
+W-CONNECT v1.0
+Copyright (c) 2026 한국서부발전(주) 및 개발자. All rights reserved.
+
+본 소프트웨어는 2026 AI 리더스 아카데미 바이브 코딩 페스타 출품 및 기관 내부 검토 목적으로 제공됩니다.
+기관의 별도 승인 없이 복제·배포·상업적 이용을 할 수 없습니다. 공개 라이선스 전환은 기관 소스코드 공개 승인 후 결정합니다.
+
+------------------------------------------------------------------------
+제3자 구성요소 (각 라이선스를 따름, requirements.txt 버전 기준)
+- FastAPI, Starlette, Uvicorn, Pydantic, SQLAlchemy, Alembic, HTTPX, python-multipart: MIT 또는 BSD-3-Clause
+- psycopg: LGPL-3.0 (동적 링크 사용, 수정 없음)
+- Pillow: MIT-CMU (HPND)
+- NumPy: BSD-3-Clause
+- OpenCV (opencv-python-headless): Apache-2.0
+- pypdfium2 / PDFium: Apache-2.0 및 BSD-3-Clause
+- RapidOCR: Apache-2.0
+- ONNX Runtime: MIT
+- PaddleOCR PP-OCRv5 모델(korean_PP-OCRv5_rec_mobile, 검출 모델): Apache-2.0 — 저장소에 포함하지 않고 scripts/fetch_models.py로 내려받음(휴대용 패키지에는 동봉)
+- 휴대용 패키지 동봉 Python 3.12.10 embeddable: PSF License (python/LICENSE.txt)
+- 테스트 전용: pytest (MIT), Playwright for Python (Apache-2.0)

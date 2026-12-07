@@ -1,7 +1,17 @@
-fastapi==0.115.12
-uvicorn==0.34.2
-SQLAlchemy==2.0.40
-psycopg[binary]==3.2.7
-python-multipart==0.0.20
-Pillow==11.2.1
-httpx==0.28.1
+# W-CONNECT v1.0 런타임 의존성 (Python 3.12, 버전 고정 · 2026-12-07 Windows 11 설치·테스트 확인)
+fastapi==0.165.2
+starlette==1.10.0
+uvicorn==0.55.0
+pydantic==2.14.4
+python-multipart==0.0.34
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.9
+httpx==0.29.0
+pillow==13.0.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pypdfium2==5.15.2
+# 로컬 OCR: PaddleOCR PP-OCRv5 모델(ONNX) 실행 런타임. 한국어 모델 파일은 scripts/fetch_models.py 로 1회 준비
+rapidocr==3.10.0
+onnxruntime==1.32.0

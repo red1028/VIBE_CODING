@@ -1,0 +1,62 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Malgun Gothic", "Noto Sans KR", sans-serif; color: #0f172a; font-size: 10.2pt; line-height: 1.5; }
+.page { width: 210mm; height: 297mm; padding: 13mm 14mm 11mm; overflow: hidden; page-break-after: always; break-after: page; position: relative; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.page::after { content: "W-CONNECT · 한국서부발전"; position: absolute; bottom: 6mm; right: 14mm; font-size: 7.5pt; color: #94a3b8; }
+h1 { font-size: 21pt; margin: 6px 0 6px; letter-spacing: -0.5px; }
+h2 { font-size: 13pt; margin: 13px 0 7px; padding-left: 9px; border-left: 4px solid #1d4ed8; }
+h2 small { font-size: 8.5pt; color: #64748b; font-weight: 400; margin-left: 6px; }
+h3 { font-size: 10.5pt; margin: 0 0 4px; color: #1d4ed8; }
+p { margin: 0 0 6px; }
+ul, ol { margin: 0; padding-left: 17px; }
+li { margin: 2px 0; }
+code { font-family: Consolas, monospace; font-size: 9pt; background: #eef2ff; padding: 0 3px; border-radius: 3px; }
+.small { font-size: 8.6pt; color: #475569; margin-top: 5px; }
+.hero { background: linear-gradient(135deg, #1e3a8a, #1d4ed8 60%, #2563eb); color: #fff; border-radius: 12px; padding: 16px 18px 14px; }
+.hero .lead { font-size: 10.8pt; opacity: .95; }
+.brand { display: flex; gap: 10px; align-items: center; }
+.brand .logo { width: 34px; height: 34px; border-radius: 9px; background: #fff; color: #1d4ed8; display: grid; place-items: center; font-weight: 800; font-size: 17pt; }
+.brand b { display: block; font-size: 13pt; }
+.brand small { opacity: .85; font-size: 8.5pt; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.chips span { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 99px; padding: 2px 10px; font-size: 8.6pt; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+.card { border: 1px solid #e2e8f0; background: #f8fafc; border-radius: 9px; padding: 9px 11px; font-size: 9.4pt; }
+.flow { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; counter-reset: s; }
+.flow li { counter-increment: s; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 6px 4px; text-align: center; font-size: 8.6pt; margin: 0; }
+.flow li::before { content: counter(s); display: block; font-weight: 800; color: #1d4ed8; }
+.flow li b { display: block; font-size: 9pt; }
+.flow li span { color: #475569; font-size: 7.8pt; }
+.shot { margin: 0; }
+.shot img { width: 100%; display: block; border: 1px solid #cbd5e1; border-radius: 7px; box-shadow: 0 1px 4px rgba(15,23,42,.12); }
+.shot figcaption { font-size: 8.3pt; color: #475569; margin-top: 3px; }
+.shot.wide { margin-top: 10px; }
+.shot.short img { height: 66mm; object-fit: cover; object-position: center bottom; }
+.split { display: grid; grid-template-columns: 1.15fr 1fr; gap: 12px; align-items: start; }
+.split.rev { grid-template-columns: 1fr 1.15fr; }
+.points { font-size: 9.4pt; }
+.points li { margin: 4px 0; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 9.2pt; }
+.tbl th { background: #1e3a8a; color: #fff; text-align: left; padding: 5px 8px; }
+.tbl td { border-bottom: 1px solid #e2e8f0; padding: 4px 8px; }
+.tbl tr:nth-child(even) td { background: #f8fafc; }
+.demo td:first-child { white-space: nowrap; color: #1d4ed8; font-weight: 700; }
+.note { background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 7px 10px; font-size: 9pt; margin: 8px 0; }
+.shots { margin-top: 6px; }
+.shots .shot img { height: 46mm; object-fit: cover; object-position: top left; }
+.mob .shot.tall img { object-position: top center; }
+.arch { border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; background: #f8fafc; margin-bottom: 9px; }
+.layer { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 7px 10px; }
+.layer b { margin-right: 8px; }
+.layer span { color: #475569; font-size: 9pt; }
+.layer.main { border-color: #1d4ed8; background: #eff6ff; }
+.mods { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.mods i { font-style: normal; font-size: 8.4pt; background: #fff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 2px 7px; }
+.arrow { text-align: center; font-size: 8.4pt; color: #64748b; margin: 3px 0; }
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.kpis div { border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 9px; padding: 8px 10px; }
+.kpis b { display: block; font-size: 17pt; color: #1d4ed8; line-height: 1.2; }
+.kpis span { font-size: 8.3pt; color: #334155; }

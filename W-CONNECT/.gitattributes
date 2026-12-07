@@ -1,0 +1,2 @@
+# Linux 실행기는 LF 유지(CRLF면 bash가 실행 못 함)
+*.sh text eol=lf
