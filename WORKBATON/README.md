@@ -7,10 +7,10 @@
 전임자의 업무 폴더(한글·PDF·스캔본·엑셀·워드·메일이 섞인 폴더)를 넣으면 **‘이달에 할 일’, ‘협의할 사람’, ‘진행 중인 현안’을 출처와 함께 정리한 인수인계서 초안**을 만들고, 전임자가 검토·수정·확인한 뒤 **서명란이 있는 공무원 인수인계서(HWPX)** 로 후임자에게 전달합니다. 후임자는 전임자 자료를 근거로 질문하고 답을 받습니다.
 **인터넷·설치·GPU 없이** Windows PC 한 대에서 동작하며, 모든 결과에 원문 근거 번호가 붙습니다.
 
-> **실행파일(배포 ZIP) 바로 받기:** [HaebinSallyeo_v0.5.0_Windows_x64.zip 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip) (203MB) · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0)
+> **실행파일(배포 ZIP) 바로 받기:** [HaebinSallyeo_v0.5.0_Windows_x64.zip 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip) (197MB) · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0)
 > (같은 파일이 저장소 오른쪽 **Releases → WORKBATON-v0.5.0**에도 있습니다. 실행 방법은 아래 3장)
 >
-> **시연영상(4분 41초):** [HaebinSallyeo_demo_video.mp4 보기·내려받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_demo_video.mp4) (35MB)
+> **시연영상(4분 43초):** [HaebinSallyeo_demo_video.mp4 보기·내려받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_demo_video.mp4) (27MB)
 
 ---
 
@@ -28,8 +28,8 @@
 |---|---|
 | 바로 받기 | **[ZIP 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip)** · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0) |
 | 위치 | GitHub 저장소 오른쪽 **Releases → `WORKBATON-v0.5.0`** (https://github.com/red1028/VIBE_CODING/releases) |
-| 파일 | **`HaebinSallyeo_v0.5.0_Windows_x64.zip`** (203,124,713바이트, AI 모델 제외) |
-| SHA-256 | `f18e928b69a9ac2b4c75a8e9c9fb78eacd5dd42a583d48dd8f481c468b81f9e9` (같은 위치의 `.zip.sha256`) |
+| 파일 | **`HaebinSallyeo_v0.5.0_Windows_x64.zip`** (197,022,708바이트, AI 모델 제외) |
+| SHA-256 | `13b9e63098960b61ab20ac9974bb786323b0295f1d13374e488df42b7ae482d7` (같은 위치의 `.zip.sha256`) |
 | 확인 방법 | `certutil -hashfile HaebinSallyeo_v0.5.0_Windows_x64.zip SHA256` |
 | AI 모델 | 처음 한 번 앱의 **AI 모델 준비·선택 → 인터넷에서 받기**(기본 **Gemma 4 E2B**, 2.84GB, SHA-256 자동 확인). 인터넷이 안 되는 PC는 아래 고정 주소에서 받은 파일을 USB로 `models` 폴더에 넣습니다 |
 

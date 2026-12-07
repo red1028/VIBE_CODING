@@ -102,7 +102,7 @@
 5. 설치·실행 방법 (로컬 작품)
 ━━━━━━━━━━━━━━━━━━━━
 □ 실행파일로 실행(권장, 설치 불필요)
-1. GitHub 릴리스(https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0)에서 배포 ZIP(HaebinSallyeo_v0.5.0_Windows_x64.zip, 203MB)을 받아 전체 압축 해제합니다. 실행파일만 따로 복사하면 동작하지 않습니다.
+1. GitHub 릴리스(https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0)에서 배포 ZIP(HaebinSallyeo_v0.5.0_Windows_x64.zip, 197MB)을 받아 전체 압축 해제합니다. 실행파일만 따로 복사하면 동작하지 않습니다.
 2. WorkBaton.exe를 더블클릭합니다. 잠시 뒤 브라우저에 http://127.0.0.1:8501 이 자동으로 열립니다(Windows 보호 창이 나오면 '추가 정보 → 실행'). 포트가 사용 중이면 8502~8510 중 빈 포트로 열리며 실행 창에 주소가 표시됩니다. 실행한 PC에서만 접속됩니다.
 3. AI 기능은 처음 한 번 'AI 모델 준비·선택 → 인터넷에서 받기'(Gemma 4 E2B, 2.84GB)로 준비합니다. 인터넷이 안 되는 PC는 받은 모델 파일을 models 폴더에 넣으면 됩니다. 모델 없이도 초안·요약·HWPX 내보내기는 동작합니다.
 4. 종료는 실행 창을 닫습니다.
