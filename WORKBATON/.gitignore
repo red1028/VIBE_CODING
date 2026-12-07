@@ -30,3 +30,6 @@ workbaton_mvp/assets/kordoc/
 
 # Signed application form with contact details: submitted by e-mail only, not kept in the repository.
 workbaton_mvp/docs/[[]참가신청서[]]*.pdf
+
+# 구동안내서 PDF: 팀원 이름이 들어 있던 이전본이라 공개 저장소에서 제외(이름 정리 후 재생성 필요)
+workbaton_mvp/docs/[[]구동안내서[]]*.pdf
