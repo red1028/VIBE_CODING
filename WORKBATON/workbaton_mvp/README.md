@@ -24,7 +24,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 등록 위치 | GitHub 저장소 **Releases → `v0.5.0`** — [ZIP 바로 받기](https://github.com/red1028/VIBE_CODING/releases/download/v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/v0.5.0) |
+| 등록 위치 | GitHub 저장소 **Releases → `WORKBATON-v0.5.0`** — [ZIP 바로 받기](https://github.com/red1028/VIBE_CODING/releases/download/WORKBATON-v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/WORKBATON-v0.5.0) |
 | 파일 | `HaebinSallyeo_v0.5.0_Windows_x64.zip` (AI 모델 제외 — 모델은 처음 실행 때 앱에서 받거나 USB로 넣음, 아래 4번) |
 | SHA-256 | 배포 ZIP과 같은 위치의 `.zip.sha256` 파일, 그리고 GitHub 저장소 `WORKBATON/README.md`에 적힌 값 |
 | 무결성 확인 | 명령 프롬프트에서 `certutil -hashfile HaebinSallyeo_v0.5.0_Windows_x64.zip SHA256` 결과가 위 값과 같은지 확인 |
