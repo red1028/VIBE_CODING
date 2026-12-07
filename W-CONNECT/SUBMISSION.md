@@ -5,7 +5,7 @@
 | 소속기관 | 한국서부발전 |
 | 작품명 | W-CONNECT: AI 기반 사내 업무 인맥·명함관리 플랫폼 |
 | 배포 주소 | **Local** (사내 PC 127.0.0.1 실행) |
-| GitHub 저장소 | https://github.com/red1028/VIBE_CODING (W-CONNECT 폴더) |
+| GitHub 저장소 주소 | https://github.com/red1028/VIBE_CODING/tree/main/W-CONNECT |
 | 실행 환경·설치 | [README.md](README.md) §1–2 — Windows, `start-demo.cmd` 더블클릭. 휴대용 패키지는 Python 설치 불필요, 소스 실행은 Python 3.12 |
 | 작품 설명(10,000자 이내) | [docs/FESTA_SUBMISSION.md](docs/FESTA_SUBMISSION.md) |
 | 설명자료(5쪽 이내 문서) | `dist/W-CONNECT-설명자료.pdf` (원본 `docs/brief/brief.html`) |

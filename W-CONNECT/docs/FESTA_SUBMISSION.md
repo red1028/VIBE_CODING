@@ -1,6 +1,7 @@
 # W-CONNECT: AI 기반 사내 업무 인맥·명함관리 플랫폼
 
 - 소속기관: 한국서부발전 · 배포 주소: **Local** (사내 PC 127.0.0.1 실행) · 버전 v1.0.0
+- GitHub: https://github.com/red1028/VIBE_CODING/tree/main/W-CONNECT · 실행파일·시연영상: Releases `W-CONNECT-v1.0.0`
 - 실행 환경: Windows 10/11 + Python 3.12 (Linux 스크립트 제공) · 설치·실행: README.md
 
 ## 1. 작품 개요
