@@ -6,6 +6,11 @@
 **개인/부서/전사/선택 공유**와 **필드 단위 공개 설정**으로 업무 인맥을 안전하게 공유·검색·인수인계하는 웹 서비스입니다.
 외부 AI API·CDN·텔레메트리를 사용하지 않으며, 모든 데이터는 로컬 DB와 로컬 폴더에만 저장됩니다.
 
+> **실행파일(휴대용 패키지) 바로 받기:** [W-CONNECT_v1.0_Windows_x64_portable.zip 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_v1.0_Windows_x64_portable.zip) (145MB, Python·OCR 모델 동봉) · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_v1.0_Windows_x64_portable.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/W-CONNECT-v1.0.0)
+> (같은 파일이 저장소 오른쪽 **Releases → W-CONNECT-v1.0.0**에도 있습니다. 실행 방법은 아래 2장)
+>
+> **시연영상(4분 16초):** [W-CONNECT_demo_video.mp4 보기·내려받기](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_demo_video.mp4) (17MB) · **설명자료(5쪽):** [W-CONNECT_brief.pdf](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_brief.pdf)
+
 ![대시보드](docs/screenshots/02_dashboard.png)
 
 ## 1. 실행 환경
@@ -22,8 +27,18 @@
 
 ## 2. 설치·실행 (DEMO MODE, 명령 1개 · Docker 불필요)
 
-**방법 A — 휴대용 패키지 (Python 설치 불필요, 권장)**: `W-CONNECT-v1.0-portable-win64.zip`을 풀고 `start-demo.cmd` 더블클릭.
-Python 3.12(공식 embeddable)·패키지·OCR 모델이 동봉되어 **설치·인터넷·관리자 권한 없이** 실행됩니다. 패키지 생성: `py -3.12 scripts\build_portable.py`
+**방법 A — 휴대용 패키지 (Python 설치 불필요, 권장)**
+
+| 항목 | 내용 |
+|---|---|
+| 바로 받기 | **[ZIP 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_v1.0_Windows_x64_portable.zip)** · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/W-CONNECT-v1.0.0/W-CONNECT_v1.0_Windows_x64_portable.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/W-CONNECT-v1.0.0) |
+| 위치 | GitHub 저장소 오른쪽 **Releases → `W-CONNECT-v1.0.0`** (https://github.com/red1028/VIBE_CODING/releases) |
+| 파일 | **`W-CONNECT_v1.0_Windows_x64_portable.zip`** (약 145MB: 공식 embeddable Python 3.12.10·패키지·OCR 모델 동봉) |
+| 확인 방법 | `certutil -hashfile W-CONNECT_v1.0_Windows_x64_portable.zip SHA256` 결과를 `.sha256` 파일과 비교 |
+| 실행 | ① ZIP **전체를 압축 해제** → ② `W-CONNECT\start-demo.cmd` 더블클릭 → ③ 브라우저에서 **http://127.0.0.1:8000** 접속 |
+| 필요 없음 | Python 설치·인터넷·관리자 권한·Docker·GPU (Windows 보호 창이 나오면 ‘추가 정보 → 실행’) |
+
+직접 만들기: `py -3.12 scripts\build_portable.py` → `dist\W-CONNECT_v1.0_Windows_x64_portable.zip`
 
 **방법 B — 소스 ZIP/저장소 (Python 3.12 필요)**: 최초 실행 시 가상환경·패키지·OCR 모델을 자동 준비합니다.
 

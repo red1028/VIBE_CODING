@@ -3,7 +3,7 @@
 검증 환경: Windows 11 Enterprise 10.0.26100, Python 3.12.10, Microsoft Edge.
 
 ## 0. 휴대용 패키지 — Python 설치 없이 실행 (권장)
-`W-CONNECT-v1.0-portable-win64.zip`(약 145 MiB)에는 python.org 공식 embeddable Python 3.12.10, 런타임 패키지, 로컬 OCR 모델이 모두 들어 있습니다.
+`W-CONNECT_v1.0_Windows_x64_portable.zip`(약 145 MiB)에는 python.org 공식 embeddable Python 3.12.10, 런타임 패키지, 로컬 OCR 모델이 모두 들어 있습니다. 받기: [GitHub Release W-CONNECT-v1.0.0](https://github.com/red1028/VIBE_CODING/releases/tag/W-CONNECT-v1.0.0)
 **Python 설치·인터넷·관리자 권한·Docker가 필요 없습니다.**
 1. ZIP을 원하는 폴더에 압축 해제
 2. `W-CONNECT\start-demo.cmd` 더블클릭 → http://127.0.0.1:8000 접속

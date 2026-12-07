@@ -32,7 +32,7 @@
 - `scripts/demo.py --check --reset`(Windows): 환경 점검·설치·모델 확인·DB 초기화 정상
 - `start-demo.cmd --check --no-install`를 cmd.exe에서 실행: 정상(PowerShell 미사용)
 - **제출 ZIP 깨끗한 설치 검증**: `dist/W-CONNECT-v1.0-festa.zip`을 새 폴더에 풀고 `start-demo.cmd --check --reset`(cmd.exe) 실행 → 새 가상환경 생성·패키지 설치·OCR 모델 내려받기(SHA-256 검증)·DB 초기화 성공 → 같은 폴더에서 `pytest` **53개 통과**. 최종 ZIP(2026-12-07 21시)도 같은 폴더에 다시 풀어(가상환경 재사용) `--reset --check` 후 **56개 통과**
-- **휴대용 패키지 검증**: `dist/W-CONNECT-v1.0-portable-win64.zip`을 새 폴더에 풀고 PATH에 Python이 없는 상태(cmd.exe)로 `start-demo.cmd --reset --check` → 서버 실행 → 로그인·`01_kr_basic.png` 업로드·로컬 OCR(이름·회사·이메일·휴대전화 정확) 통과. 동봉 Python의 `sys.path`가 패키지 내부로만 고정됨을 확인. 발견·수정 결함: embeddable Python에 `venv` 모듈이 없어 실행기가 시작하지 못함 → 필요할 때만 가져오도록 수정, 회귀 테스트 추가
+- **휴대용 패키지 검증**: `dist/W-CONNECT_v1.0_Windows_x64_portable.zip`을 새 폴더에 풀고 PATH에 Python이 없는 상태(cmd.exe)로 `start-demo.cmd --reset --check` → 서버 실행 → 로그인·`01_kr_basic.png` 업로드·로컬 OCR(이름·회사·이메일·휴대전화 정확) 통과. 동봉 Python의 `sys.path`가 패키지 내부로만 고정됨을 확인. 발견·수정 결함: embeddable Python에 `venv` 모듈이 없어 실행기가 시작하지 못함 → 필요할 때만 가져오도록 수정, 회귀 테스트 추가
 - 이 과정에서 발견·수정한 결함: 한글 주석이 든 `start-demo.cmd`를 cmd.exe가 잘못 해석해 엉뚱한 명령을 실행(빈 폴더 생성) → 실행기를 ASCII 전용으로 바꾸고 회귀 테스트 추가
 
 ## NOT TESTED

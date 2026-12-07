@@ -1,4 +1,4 @@
-"""Python 설치 없이 실행되는 Windows 휴대용 패키지 생성: dist/W-CONNECT-v1.0-portable-win64.zip
+"""Python 설치 없이 실행되는 Windows 휴대용 패키지 생성: dist/W-CONNECT_v1.0_Windows_x64_portable.zip
 
 구성: python/ (python.org 공식 embeddable Python 3.12.10 + 런타임 패키지) + 앱 소스 + 로컬 OCR 모델.
 받는 PC에서는 압축을 풀고 start-demo.cmd 를 더블클릭하면 된다(인터넷·Python 설치·관리자 권한·Docker 불필요).
@@ -24,7 +24,7 @@ from make_submission import included, scan  # noqa: E402  같은 포함 규칙·
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 STAGE = DIST / "portable" / "W-CONNECT"
-OUT = DIST / "W-CONNECT-v1.0-portable-win64.zip"
+OUT = DIST / "W-CONNECT_v1.0_Windows_x64_portable.zip"
 EMBED_NAME = "python-3.12.10-embed-amd64.zip"
 EMBED_URL = "https://www.python.org/ftp/python/3.12.10/" + EMBED_NAME
 # 2026-12-07 python.org에서 HTTPS로 받은 파일의 SHA-256(다른 파일이면 빌드 중단)
