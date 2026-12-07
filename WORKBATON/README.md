@@ -9,6 +9,8 @@
 
 > **실행파일(배포 ZIP) 바로 받기:** [HaebinSallyeo_v0.5.0_Windows_x64.zip 내려받기](https://github.com/red1028/VIBE_CODING/releases/download/v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip) (203MB) · [SHA-256 파일](https://github.com/red1028/VIBE_CODING/releases/download/v0.5.0/HaebinSallyeo_v0.5.0_Windows_x64.zip.sha256) · [릴리스 화면](https://github.com/red1028/VIBE_CODING/releases/tag/v0.5.0)
 > (같은 파일이 저장소 오른쪽 **Releases → v0.5.0**에도 있습니다. 실행 방법은 아래 3장)
+>
+> **시연영상(4분 41초):** [HaebinSallyeo_demo_video.mp4 보기·내려받기](https://github.com/red1028/VIBE_CODING/releases/download/v0.5.0/HaebinSallyeo_demo_video.mp4) (35MB)
 
 ---
 
