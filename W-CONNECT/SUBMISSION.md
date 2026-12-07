@@ -13,4 +13,4 @@
 대외협력·구매·연구개발·디지털 업무 등 외부 업무협의가 있는 부서와 정부·지자체·공공기관에 적용 가능하다. 운영 도입에는 개인정보 처리 근거, 공유 범위, 보존기간, 내부 인증 및 모바일 보안 규격 확인이 필요하다.
 
 ## 설치 및 시연
-Windows에서 Python 3.12와 Tesseract OCR(한국어 및 영어 모델)을 설치한 뒤 VS Code PowerShell에서 `powershell -ExecutionPolicy RemoteSigned -File .\start-demo.ps1`을 실행한다. 패키지 최초 설치에는 인터넷 또는 승인된 내부 패키지 저장소가 필요하다. http://127.0.0.1:8000 에 접속한다. demo / Wconnect-demo-2026! 로 로그인하고 samples/sample-card.png를 명함 등록 화면에서 선택하여 이미지 등록, OCR 인식, 필드 확인, 저장을 수행한다. 동일 이미지 등록 과정에서 중복 확인을 수행한다. 기존 명함의 직급을 수정하고 변경 이력을 확인한다. 부서 공유로 전환하고 demo2로 로그인해 조회, demo3으로 로그인해 접근 차단을 확인한다. 실제 개인정보 사용 금지. 데모는 localhost 전용이다.
+Windows에서 Python 3.12와 Tesseract OCR(한국어 및 영어 모델)을 설치한 뒤 VS Code PowerShell에서 `powershell -ExecutionPolicy RemoteSigned -File .\start-demo.ps1`을 실행한다. 패키지 최초 설치에는 인터넷 또는 승인된 내부 패키지 저장소가 필요하다. http://127.0.0.1:8000 에 접속한다. demo / Wconnect-demo-2026! 로 로그인하고 samples/sample-card.png를 명함 등록 화면에서 선택하여 이미지 등록, OCR 인식, 필드 확인, 저장을 수행한다. 동일 이미지 등록 과정에서 중복 확인을 수행한다. 기존 명함의 직급을 수정하고 변경 이력을 확인한다. 부서 공유로 전환하고 demo2로 로그인해 조회, demo3으로 로그인해 접근 차단을 확인한다. 실제 개인정보 사용 금지. 데모는 127.0.0.1 전용이다.

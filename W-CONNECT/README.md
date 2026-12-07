@@ -7,10 +7,10 @@ code .
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 $env:DEMO_PASSWORD = Read-Host '개발용 비밀번호'
-.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
-http://localhost:8000 접속. 계정 demo, demo2 (동일 부서), demo3 (다른 부서). 위에서 입력한 개발용 비밀번호 사용. 기본 DB는 SQLite. 실제 개인정보 입력 금지. 개발 환경에서만 사용.
+http://127.0.0.1:8000 접속(127.0.0.1 전용, 외부 접속 불가). 계정 demo, demo2 (동일 부서), demo3 (다른 부서). 위에서 입력한 개발용 비밀번호 사용. 기본 DB는 SQLite. 실제 개인정보 입력 금지. 개발 환경에서만 사용.
 
 ## Docker / PostgreSQL
 
@@ -21,7 +21,7 @@ docker compose up -d --build
 docker compose logs -f web
 ```
 
-http://localhost:8000 접속. Docker 및 PostgreSQL 실환경 테스트는 미수행. 초기 빌드에는 패키지 및 이미지 반입이 필요하다.
+http://127.0.0.1:8000 접속(호스트 포트는 compose.yaml에서 127.0.0.1에만 공개). Docker 및 PostgreSQL 실환경 테스트는 미수행. 초기 빌드에는 패키지 및 이미지 반입이 필요하다.
 
 ## 폐쇄망 반입
 
