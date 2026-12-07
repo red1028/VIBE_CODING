@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: wconnect
+      POSTGRES_USER: wconnect
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U wconnect -d wconnect']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  web:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://wconnect:${DB_PASSWORD}@db:5432/wconnect
+    ports: ['127.0.0.1:8000:8000']
+    volumes: [images:/app/data]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  dbdata:
+  images:

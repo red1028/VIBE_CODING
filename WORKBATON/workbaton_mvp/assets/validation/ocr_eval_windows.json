@@ -1,0 +1,38 @@
+{
+  "fonts": [
+    "builtin-korea",
+    "malgun"
+  ],
+  "scan_dpi": [
+    150,
+    200
+  ],
+  "font_sizes": [
+    13,
+    22
+  ],
+  "sentences": 12,
+  "english_sentences": 4,
+  "results": {
+    "current": {
+      "cer_mean": 0.0549,
+      "cer_worst": 0.1061,
+      "dates": "59/72",
+      "keywords": "340/368",
+      "english_cer": 0.0242,
+      "english_keywords": "136/136",
+      "seconds_per_page": 0.53,
+      "pages": 24
+    },
+    "korfirst": {
+      "cer_mean": 0.0143,
+      "cer_worst": 0.0379,
+      "dates": "64/72",
+      "keywords": "359/368",
+      "english_cer": 0.0242,
+      "english_keywords": "136/136",
+      "seconds_per_page": 0.91,
+      "pages": 24
+    }
+  }
+}

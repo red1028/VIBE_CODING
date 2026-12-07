@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-06",
+  "platform": "Intel Mac x86_64; CPU, 4 threads",
+  "model": "Qwen3-4B-Q4_K_M",
+  "notes": "Same synthetic documents and questions. Before=original per-request CLI; after=resident concise mode. Each response is checked for expected fields and citations. Tiny benchmark, not a guarantee for other PCs.",
+  "before": [
+    {
+      "question": "월간 보고서 제출 마감과 첨부할 자료는 무엇인가요?",
+      "seconds": 21.094,
+      "expected_fields": true,
+      "citations_valid": true
+    },
+    {
+      "question": "구매 요청은 어떤 순서로 처리하나요?",
+      "seconds": 16.983,
+      "expected_fields": true,
+      "citations_valid": true
+    },
+    {
+      "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+      "seconds": 19.494,
+      "expected_fields": true,
+      "citations_valid": true
+    }
+  ],
+  "resident_initial": [
+    {
+      "question": "월간 보고서 제출 마감과 첨부할 자료는 무엇인가요?",
+      "seconds": 20.048,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": false,
+      "startup_seconds": 2.94,
+      "inference_seconds": 17.107,
+      "total_seconds": 20.046,
+      "tokens_cached": 512,
+      "timings": {
+        "prompt_n": 460,
+        "prompt_ms": 9548.334,
+        "prompt_per_token_ms": 20.757247826086957,
+        "prompt_per_second": 48.17594357298351,
+        "predicted_n": 53,
+        "predicted_ms": 7568.406,
+        "predicted_per_token_ms": 142.80011320754716,
+        "predicted_per_second": 7.0027955688423695
+      }
+    },
+    {
+      "question": "월간 보고서 제출 마감과 첨부할 자료는 무엇인가요?",
+      "seconds": 6.46,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 6.458,
+      "total_seconds": 6.458,
+      "tokens_cached": 512,
+      "timings": {
+        "prompt_n": 1,
+        "prompt_ms": 132.265,
+        "prompt_per_token_ms": 132.265,
+        "prompt_per_second": 7.560579140362153,
+        "predicted_n": 53,
+        "predicted_ms": 6324.323,
+        "predicted_per_token_ms": 119.32684905660378,
+        "predicted_per_second": 8.380343635200163
+      }
+    },
+    {
+      "question": "구매 요청은 어떤 순서로 처리하나요?",
+      "seconds": 13.541,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 13.539,
+      "total_seconds": 13.539,
+      "tokens_cached": 436,
+      "timings": {
+        "prompt_n": 227,
+        "prompt_ms": 4850.019,
+        "prompt_per_token_ms": 21.365722466960353,
+        "prompt_per_second": 46.80394035569757,
+        "predicted_n": 74,
+        "predicted_ms": 8688.523,
+        "predicted_per_token_ms": 117.41247297297296,
+        "predicted_per_second": 8.516982690844003
+      }
+    },
+    {
+      "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+      "seconds": 10.645,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 10.644,
+      "total_seconds": 10.644,
+      "tokens_cached": 471,
+      "timings": {
+        "prompt_n": 296,
+        "prompt_ms": 5835.618,
+        "prompt_per_token_ms": 19.714925675675676,
+        "prompt_per_second": 50.72299112107749,
+        "predicted_n": 40,
+        "predicted_ms": 4805.199,
+        "predicted_per_token_ms": 120.12997499999999,
+        "predicted_per_second": 8.324317057420515
+      }
+    }
+  ],
+  "after": [
+    {
+      "question": "월간 보고서 제출 마감과 첨부할 자료는 무엇인가요?",
+      "seconds": 15.685,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": false,
+      "startup_seconds": 3.202,
+      "inference_seconds": 12.479,
+      "total_seconds": 15.682,
+      "tokens_cached": 367,
+      "timings": {
+        "prompt_n": 323,
+        "prompt_ms": 7300.638,
+        "prompt_per_token_ms": 22.602594427244583,
+        "prompt_per_second": 44.24270865094256,
+        "predicted_n": 45,
+        "predicted_ms": 5144.711,
+        "predicted_per_token_ms": 114.32691111111112,
+        "predicted_per_second": 8.746847004622806
+      }
+    },
+    {
+      "question": "월간 보고서 제출 마감과 첨부할 자료는 무엇인가요?",
+      "seconds": 5.234,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 5.232,
+      "total_seconds": 5.232,
+      "tokens_cached": 367,
+      "timings": {
+        "prompt_n": 1,
+        "prompt_ms": 111.827,
+        "prompt_per_token_ms": 111.827,
+        "prompt_per_second": 8.942384218480331,
+        "predicted_n": 45,
+        "predicted_ms": 5117.155,
+        "predicted_per_token_ms": 113.71455555555555,
+        "predicted_per_second": 8.793948981416433
+      }
+    },
+    {
+      "question": "구매 요청은 어떤 순서로 처리하나요?",
+      "seconds": 6.774,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 6.772,
+      "total_seconds": 6.772,
+      "tokens_cached": 286,
+      "timings": {
+        "prompt_n": 132,
+        "prompt_ms": 3006.789,
+        "prompt_per_token_ms": 22.77870454545455,
+        "prompt_per_second": 43.900652822662316,
+        "predicted_n": 35,
+        "predicted_ms": 3762.744,
+        "predicted_per_token_ms": 107.50697142857143,
+        "predicted_per_second": 9.301722360064888
+      }
+    },
+    {
+      "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+      "seconds": 6.724,
+      "expected_fields": true,
+      "citations_valid": true,
+      "reused_model": true,
+      "startup_seconds": 0.0,
+      "inference_seconds": 6.723,
+      "total_seconds": 6.723,
+      "tokens_cached": 315,
+      "timings": {
+        "prompt_n": 167,
+        "prompt_ms": 3640.701,
+        "prompt_per_token_ms": 21.80060479041916,
+        "prompt_per_second": 45.87028706834205,
+        "predicted_n": 29,
+        "predicted_ms": 3079.159,
+        "predicted_per_token_ms": 106.17789655172415,
+        "predicted_per_second": 9.41815606144405
+      }
+    }
+  ],
+  "runtime_checks": {
+    "app_controls_real_model_reused_same_worker_pid": true,
+    "memory_release_button_stops_worker": true,
+    "unauthenticated_completion_rejected": true,
+    "owner_hard_exit_stops_native_engine_and_removes_credentials": true,
+    "idle_release_unit_test": true,
+    "index_yields_to_ai_unit_test": true,
+    "windows_runtime_validation": "pending"
+  },
+  "automated_tests": {
+    "passed": 69,
+    "total": 70,
+    "known_baseline_failure": "test_actual_korean_scan"
+  }
+}

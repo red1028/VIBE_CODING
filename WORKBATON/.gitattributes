@@ -1,0 +1,2 @@
+# Preserve official vendor bytes and hashes across Windows/macOS checkouts.
+workbaton_mvp/vendor/llama/** -text whitespace=cr-at-eol

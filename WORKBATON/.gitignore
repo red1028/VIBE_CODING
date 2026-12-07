@@ -1,0 +1,32 @@
+
+# Local data and large GGUF weights. Models are downloaded separately; vendor binaries are tracked.
+workbaton_mvp/.runtime/
+workbaton_mvp/models/*.gguf
+workbaton_mvp/models/*.part
+workbaton_mvp/models/*.verified.json
+workbaton_mvp/models.zip
+workbaton_mvp/build/
+workbaton_mvp/dist/
+workbaton_mvp/releases/
+workbaton_mvp/vendor/llama/*-b*/
+workbaton_mvp/**/__pycache__/
+
+# Machine-specific secrets and editor metadata.
+.DS_Store
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Local Python environments (including kept-aside ones such as .venv-anaconda3.13.13/).
+.venv/
+.venv*/
+venv/
+
+# Platform-specific prepared kordoc runtime; source manifest preparation is tracked.
+workbaton_mvp/assets/kordoc/
+
+# Signed application form with contact details: submitted by e-mail only, not kept in the repository.
+workbaton_mvp/docs/[[]참가신청서[]]*.pdf

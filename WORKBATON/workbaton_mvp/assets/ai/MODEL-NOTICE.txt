@@ -1,0 +1,19 @@
+Model: empero-ai/Qwen3.8-4B-Distill-GGUF (Empero, third-party distillation)
+Revision: 391fc7d103e3942a408def3e4f51c2f85d464417
+File: Qwen3.8-4B-Q4_K_M.gguf
+SHA-256: dec96e8cf2e11b613bb46513dec485377f9ca5a351e71712ee0e244f287c6790
+
+The pinned model repository declares Apache-2.0 in its model card metadata.
+It does not contain a separate LICENSE file. MODEL-CARD.md preserves that
+declaration and the distributor's provenance statements at the pinned revision.
+LICENSE-model.txt is the Apache-2.0 license from its Qwen3.5-4B base model,
+revision 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a; it is not represented
+as a separate license file supplied by Empero.
+
+Sources:
+https://huggingface.co/empero-ai/Qwen3.8-4B-Distill-GGUF/tree/391fc7d103e3942a408def3e4f51c2f85d464417
+https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/LICENSE
+
+Runtime: ggml-org/llama.cpp b12140, MIT; see LICENSE-llama.txt and
+the additional dependency license files distributed with the engine.
+Full application dependency license review remains part of release validation.

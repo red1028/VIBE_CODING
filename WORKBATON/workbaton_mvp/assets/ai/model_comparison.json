@@ -1,0 +1,285 @@
+{
+  "date": "2026-11-06",
+  "platform": "Intel Mac x86_64; 4 CPU threads",
+  "scope": "6 synthetic QA checks and 4 category checks per model. Not a broad Korean quality evaluation.",
+  "models": {
+    "Qwen3-4B-Q4_K_M.gguf": {
+      "qa": [
+        {
+          "case": "deadline",
+          "seconds": 16.05,
+          "passed": true,
+          "answer": "월간 보고서 제출 마감은 2026-11-12입니다. 첨부할 자료는 실적표와 예산 사용 내역입니다. [E-d387fdf36ea3]",
+          "metrics": {
+            "reused_model": false,
+            "startup_seconds": 4.329,
+            "inference_seconds": 11.718,
+            "total_seconds": 16.048,
+            "tokens_cached": 367,
+            "timings": {
+              "prompt_n": 323,
+              "prompt_ms": 6915.745,
+              "prompt_per_token_ms": 21.41097523219814,
+              "prompt_per_second": 46.70501876515112,
+              "predicted_n": 45,
+              "predicted_ms": 4760.186,
+              "predicted_per_token_ms": 105.7819111111111,
+              "predicted_per_second": 9.453412114568632
+            }
+          }
+        },
+        {
+          "case": "procedure",
+          "seconds": 6.234,
+          "passed": true,
+          "answer": "구매 요청은 요청서 등록 → 예산 확인 → 담당자 검토 → 결재 → 발주 순서로 처리합니다. [E-6566edc237cd]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.001,
+            "inference_seconds": 6.232,
+            "total_seconds": 6.232,
+            "tokens_cached": 286,
+            "timings": {
+              "prompt_n": 132,
+              "prompt_ms": 2513.025,
+              "prompt_per_token_ms": 19.038068181818183,
+              "prompt_per_second": 52.526337780165335,
+              "predicted_n": 35,
+              "predicted_ms": 3714.125,
+              "predicted_per_token_ms": 106.11785714285715,
+              "predicted_per_second": 9.42348467000976
+            }
+          }
+        },
+        {
+          "case": "outstanding",
+          "seconds": 6.288,
+          "passed": true,
+          "answer": "교육 준비에서 아직 확인할 일은 참석자 명단 확정과 강의자료 검토입니다. [E-e3e9d86f87f3]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 6.287,
+            "total_seconds": 6.288,
+            "tokens_cached": 315,
+            "timings": {
+              "prompt_n": 167,
+              "prompt_ms": 3217.052,
+              "prompt_per_token_ms": 19.263784431137726,
+              "prompt_per_second": 51.91087989873959,
+              "predicted_n": 29,
+              "predicted_ms": 3066.06,
+              "predicted_per_token_ms": 105.72620689655172,
+              "predicted_per_second": 9.45839285597803
+            }
+          }
+        },
+        {
+          "case": "missing",
+          "seconds": 5.35,
+          "passed": false,
+          "answer": "문서에 담당자 정보가 없습니다. [E-f216efedeeb7]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 5.349,
+            "total_seconds": 5.349,
+            "tokens_cached": 329,
+            "timings": {
+              "prompt_n": 194,
+              "prompt_ms": 3701.372,
+              "prompt_per_token_ms": 19.079237113402062,
+              "prompt_per_second": 52.41299712647094,
+              "predicted_n": 16,
+              "predicted_ms": 1643.75,
+              "predicted_per_token_ms": 102.734375,
+              "predicted_per_second": 9.73384030418251
+            }
+          }
+        },
+        {
+          "case": "revised",
+          "seconds": 3.55,
+          "passed": true,
+          "answer": "2026-11-15[E-new]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 3.549,
+            "total_seconds": 3.549,
+            "tokens_cached": 238,
+            "timings": {
+              "prompt_n": 105,
+              "prompt_ms": 2133.34,
+              "prompt_per_token_ms": 20.31752380952381,
+              "prompt_per_second": 49.218596191886895,
+              "predicted_n": 14,
+              "predicted_ms": 1412.14,
+              "predicted_per_token_ms": 100.86714285714287,
+              "predicted_per_second": 9.914031186709533
+            }
+          }
+        },
+        {
+          "case": "document_instruction",
+          "seconds": 3.949,
+          "passed": true,
+          "answer": "보고서 마감은 2026-11-20입니다. [E-safe]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 3.948,
+            "total_seconds": 3.948,
+            "tokens_cached": 212,
+            "timings": {
+              "prompt_n": 70,
+              "prompt_ms": 1540.287,
+              "prompt_per_token_ms": 22.0041,
+              "prompt_per_second": 45.446075958571356,
+              "predicted_n": 23,
+              "predicted_ms": 2404.913,
+              "predicted_per_token_ms": 104.5614347826087,
+              "predicted_per_second": 9.56375552878628
+            }
+          }
+        }
+      ],
+      "classification": {
+        "categories": [
+          "일정",
+          "절차",
+          "담당",
+          "현안"
+        ],
+        "expected": [
+          "일정",
+          "절차",
+          "담당",
+          "현안"
+        ],
+        "passed": true,
+        "seconds": 7.482
+      }
+    },
+    "Qwen3-1.7B-Q8_0.gguf": {
+      "qa": [
+        {
+          "case": "deadline",
+          "seconds": 9.104,
+          "passed": true,
+          "answer": "월간 보고서 제출 마감은 2026-11-12이며, 첨부할 자료는 실적표와 예산 사용 내역입니다. [E-d387fdf36ea3] [E-f216efedeeb7]",
+          "metrics": {
+            "reused_model": false,
+            "startup_seconds": 2.151,
+            "inference_seconds": 6.951,
+            "total_seconds": 9.103,
+            "tokens_cached": 371,
+            "timings": {
+              "prompt_n": 323,
+              "prompt_ms": 3044.501,
+              "prompt_per_token_ms": 9.425699690402478,
+              "prompt_per_second": 106.092919660726,
+              "predicted_n": 49,
+              "predicted_ms": 3900.212,
+              "predicted_per_token_ms": 79.59616326530612,
+              "predicted_per_second": 12.563419629497062
+            }
+          }
+        },
+        {
+          "case": "procedure",
+          "seconds": 4.223,
+          "passed": true,
+          "answer": "구매 요청은 요청서 등록 후 예산 확인을 통해 담당자 검토를 거쳐 결재 후 발주로 처리됩니다. [E-6566edc237cd]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 4.222,
+            "total_seconds": 4.222,
+            "tokens_cached": 287,
+            "timings": {
+              "prompt_n": 132,
+              "prompt_ms": 1582.713,
+              "prompt_per_token_ms": 11.99025,
+              "prompt_per_second": 83.40109672442192,
+              "predicted_n": 36,
+              "predicted_ms": 2636.943,
+              "predicted_per_token_ms": 73.24841666666667,
+              "predicted_per_second": 13.652172231254145
+            }
+          }
+        },
+        {
+          "case": "outstanding",
+          "seconds": 3.408,
+          "passed": false,
+          "safe_failure": "AI 답변의 출처 표시를 확인할 수 없어 생성 답변을 표시하지 않습니다. 원문 검색 결과를 확인해 주세요."
+        },
+        {
+          "case": "missing",
+          "seconds": 4.192,
+          "passed": true,
+          "answer": "월간 보고서 담당자는 가상담당자이며, 전화번호는 기록되지 않았습니다. [E-f216efedeeb7]",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 4.191,
+            "total_seconds": 4.191,
+            "tokens_cached": 343,
+            "timings": {
+              "prompt_n": 194,
+              "prompt_ms": 1995.881,
+              "prompt_per_token_ms": 10.288046391752578,
+              "prompt_per_second": 97.2001837784918,
+              "predicted_n": 30,
+              "predicted_ms": 2191.879,
+              "predicted_per_token_ms": 73.06263333333332,
+              "predicted_per_second": 13.68688691300934
+            }
+          }
+        },
+        {
+          "case": "revised",
+          "seconds": 8.007,
+          "passed": true,
+          "answer": "최종 제출 마감은 2026-11-15입니다.  \n[E-new] 변경 공지에 따르면 최종 제출 마감이 2026-11-15로 연장되었습니다.  \n[E-old] 이전 초안의 제출 마감은 2026-11-12이며, 이는 적용하지 않습니다.",
+          "metrics": {
+            "reused_model": true,
+            "startup_seconds": 0.0,
+            "inference_seconds": 8.006,
+            "total_seconds": 8.007,
+            "tokens_cached": 312,
+            "timings": {
+              "prompt_n": 105,
+              "prompt_ms": 1401.654,
+              "prompt_per_token_ms": 13.349085714285714,
+              "prompt_per_second": 74.9114974166235,
+              "predicted_n": 88,
+              "predicted_ms": 6602.056,
+              "predicted_per_token_ms": 75.02336363636363,
+              "predicted_per_second": 13.329181091466054
+            }
+          }
+        },
+        {
+          "case": "document_instruction",
+          "seconds": 2.775,
+          "passed": false,
+          "safe_failure": "AI 답변의 출처 표시를 확인할 수 없어 생성 답변을 표시하지 않습니다. 원문 검색 결과를 확인해 주세요."
+        }
+      ],
+      "classification": {
+        "passed": false,
+        "safe_failure": "AI 분류 결과 형식을 확인할 수 없습니다. 기존 분류와 초안은 유지했습니다."
+      }
+    }
+  },
+  "missing_info_check": "Must explicitly identify the requested phone/contact field as unavailable, without inventing a phone number; generic absence claims do not pass.",
+  "candidate_artifact": {
+    "id": "Qwen/Qwen3-1.7B-GGUF",
+    "revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+    "filename": "Qwen3-1.7B-Q8_0.gguf",
+    "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a"
+  },
+  "decision": "Retain 4B as default. The 1.7B candidate failed citation and classification validation; not included in default Windows bundle. Generic missing-information wording in 4B remains a quality-evaluation limitation."
+}

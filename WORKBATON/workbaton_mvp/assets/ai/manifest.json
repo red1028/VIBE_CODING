@@ -1,0 +1,55 @@
+{
+  "engine_version": "b12140",
+  "engines": {
+    "macos-arm64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12140/llama-b12140-bin-macos-arm64.tar.gz",
+      "sha256": "f8d64e71a6fc199f0b47ddb83fa476f68e54391d298b29f7ae38125ccd0aa170"
+    },
+    "macos-x64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12140/llama-b12140-bin-macos-x64.tar.gz",
+      "sha256": "fce22f5c5f5495672f54a85ca89349471185201412e10968eb0436cf53660202"
+    },
+    "windows-x64": {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12140/llama-b12140-bin-win-cpu-x64.zip",
+      "sha256": "cc210fbbe01767d15c4b8efc71af68b14f3260f62ca6def4b1ced935a32ff738"
+    }
+  },
+  "model": {
+    "id": "ggml-org/gemma-4-E2B-it-GGUF",
+    "revision": "63f6c6f23b3e9e5f9737708daec2f88c9ac2e921",
+    "filename": "gemma-4-E2B-it-Q4_0.gguf",
+    "size": 2841481184,
+    "sha256": "8e30dff3ac4c8434c49a7036fa15564bdbb6044e42bf04550bf1a096ad7e6a52",
+    "label": "Gemma 4 E2B",
+    "license": "Apache-2.0",
+    "license_url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "note": "해빈살려 기본 모델(Google Gemma 4, 행정안전부 AI 공통기반 지원 모델 계열). 모의데이터 질의응답 10/10, 답변 완료 중앙값 2.5초, 분류가 가장 고르게 나옴",
+    "url": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/63f6c6f23b3e9e5f9737708daec2f88c9ac2e921/gemma-4-E2B-it-Q4_0.gguf"
+  },
+  "optional_models": {
+    "hyperclovax": {
+      "id": "naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF",
+      "revision": "b9bbb68d6635a8b80263bf7165c8b908d64f28de",
+      "filename": "HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M.gguf",
+      "size": 1006572160,
+      "sha256": "6e0841f886f55411327d4659308f2408424f0ac55a2d32f60a49f470c71381a6",
+      "label": "HyperCLOVA X SEED 1.5B",
+      "license": "HyperCLOVA X SEED Model License(상업 이용 가능, 월 사용자 1천만 명 초과 시 별도 계약)",
+      "license_url": "https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B/resolve/0728a47d632019a8da5f53b663db1c175dc04115/LICENSE",
+      "note": "네이버 한국어 특화 모델(행정안전부 AI 공통기반 지원 모델 계열). 모의데이터 질의응답 10/10, 답변 완료 중앙값 1.9초. 분류는 '기타'가 많음",
+      "url": "https://huggingface.co/naver-ellm/HyperCLOVAX-SEED-Text-Instruct-1.5B-GGUF/resolve/b9bbb68d6635a8b80263bf7165c8b908d64f28de/HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M.gguf"
+    },
+    "exaone": {
+      "id": "LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF",
+      "revision": "162446400ea4596377a3ce1d3ddffa32971af0a6",
+      "filename": "EXAONE-4.0-1.2B-Q4_K_M.gguf",
+      "size": 812437792,
+      "sha256": "7b5e753540183ae4d56e6febd9b48cdd944de53386e6faa8f51c8f98cb2b47df",
+      "label": "EXAONE 4.0 1.2B",
+      "license": "EXAONE AI Model License 1.2 - NC(비상업, 대회 참가 허용·정식 도입 시 LG와 별도 계약)",
+      "license_url": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF/resolve/162446400ea4596377a3ce1d3ddffa32971af0a6/LICENSE",
+      "note": "LG 한국어 특화 모델(행정안전부 AI 공통기반 지원 모델 계열). 모의데이터 질의응답 10/10 구동 확인, 다만 답변에 군더더기·오답이 있어 기본 모델보다 품질이 낮음",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF/resolve/162446400ea4596377a3ce1d3ddffa32971af0a6/EXAONE-4.0-1.2B-Q4_K_M.gguf"
+    }
+  }
+}

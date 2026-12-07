@@ -1,0 +1,38 @@
+{
+  "fonts": [
+    "builtin-korea",
+    "AppleSDGothicNeo"
+  ],
+  "scan_dpi": [
+    150,
+    200
+  ],
+  "font_sizes": [
+    13,
+    22
+  ],
+  "sentences": 12,
+  "english_sentences": 4,
+  "results": {
+    "current": {
+      "cer_mean": 0.0439,
+      "cer_worst": 0.1061,
+      "dates": "59/72",
+      "keywords": "348/368",
+      "english_cer": 0.0242,
+      "english_keywords": "136/136",
+      "seconds_per_page": 1.46,
+      "pages": 24
+    },
+    "korfirst": {
+      "cer_mean": 0.0046,
+      "cer_worst": 0.0076,
+      "dates": "64/72",
+      "keywords": "367/368",
+      "english_cer": 0.0242,
+      "english_keywords": "136/136",
+      "seconds_per_page": 2.55,
+      "pages": 24
+    }
+  }
+}

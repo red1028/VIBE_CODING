@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-05",
+  "platform": "Intel Mac; temporary synthetic data only",
+  "files": 5100,
+  "text_documents": 100,
+  "metadata_seconds": 1.34,
+  "content_seconds": 0.13,
+  "queries": [
+    {
+      "query": "업무문서",
+      "names_only": true,
+      "returned": 100,
+      "milliseconds": 8.04
+    },
+    {
+      "query": "운영위원회",
+      "names_only": false,
+      "returned": 100,
+      "milliseconds": 2.8
+    },
+    {
+      "query": "교육",
+      "names_only": false,
+      "returned": 100,
+      "milliseconds": 4.54
+    }
+  ],
+  "limits": "Synthetic benchmark; no claim of NTFS journal monitoring or equivalent performance on target PCs.",
+  "native_ai_question": {
+    "answer_seconds": 14.86,
+    "expected_fields_present": true,
+    "valid_citation": true,
+    "external_api_used": false
+  },
+  "regression_tests": {
+    "file_index_passed": 8,
+    "ui_navigation_passed": 8,
+    "full_suite_passed": 51,
+    "full_suite_total": 52,
+    "known_baseline_failure": "test_actual_korean_scan"
+  },
+  "search_repairs": {
+    "date": "2026-11-06",
+    "txt_md_ui_body_only_search": "passed",
+    "background_more_than_25_files": "passed; 32 files",
+    "background_completion_refreshes_last_query": "passed",
+    "cached_txt_md_consistency": {
+      "files": 18,
+      "sampled_queries": 54,
+      "misses": 0
+    },
+    "picker_protocol_unicode_cancel_timeout_frozen": "passed; OS dialog rendering still needs target Windows verification",
+    "pptx_slide_order_and_body_search": "passed",
+    "search_any_all_phrase_punctuation_whitespace": "passed",
+    "worker_cancel_resume_pending": "passed",
+    "full_suite_passed": 60,
+    "full_suite_total": 61,
+    "known_baseline_failure": "test_actual_korean_scan"
+  }
+}

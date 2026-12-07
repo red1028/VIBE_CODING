@@ -1,0 +1,214 @@
+[
+  {
+    "model_file": "gemma-3-4b-it-Q4_K_M.gguf",
+    "model_sha256": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19",
+    "prompt_format": "model",
+    "engine": "llama.cpp b12140 CPU",
+    "threads": 8,
+    "machine": "Darwin x86_64",
+    "measured_at": "2026-11-07T05:25:24",
+    "data": "합성 모의데이터 8개 파일",
+    "answers_ok": "10/10",
+    "classification": {
+      "status": "ok",
+      "items": 35,
+      "seconds": 31.36,
+      "categories": {
+        "일정": 7,
+        "현안": 9,
+        "담당": 3,
+        "절차": 4,
+        "기타": 12
+      }
+    },
+    "total_seconds": 211.3,
+    "answers": [
+      {
+        "detail": "brief",
+        "question": "월간 보고서 제출 마감은 언제인가요?",
+        "status": "ok",
+        "first_text_seconds": 22.31,
+        "seconds": 28.98,
+        "answer": "월간 보고서 제출 마감일은 2026년 11월 14일입니다. [E-e90c0fd4482d] 실적표와 예산 사용 내역을 첨부하여 제출해야 합니다. [E-e90c0fd4482d] 보고서 담당자는 가상담당자이며, 운영팀과 실적을 확인합니다. [E-f216efedeeb7]"
+      },
+      {
+        "detail": "brief",
+        "question": "구매 요청은 어떤 순서로 처리하나요?",
+        "status": "ok",
+        "first_text_seconds": 5.8,
+        "seconds": 19.1,
+        "answer": "구매 요청 처리 절차는 요청서 등록, 예산 확인, 담당자 검토, 결재, 발주 순서입니다 [E-6566edc237cd] . 예산 검토는 가상회계팀에 요청해야 합니다 [E-0c4eadb7a941] . 이전 교육은 과거 사례 참고용으로 활용됩니다 [E-6d0b1da47017]"
+      },
+      {
+        "detail": "brief",
+        "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+        "status": "ok",
+        "first_text_seconds": 10.06,
+        "seconds": 21.28,
+        "answer": "현재 교육 준비 단계에서 참석자 명단 확정과 강의자료 검토가 확인해야 할 사항입니다. [E-e3e9d86f87f3] 가상 교육으로 실제 행사 아님을 확인했습니다. 강사료 지급은 회계과 확인 후 진행될 예정입니다. [E-d2cf62253046]"
+      },
+      {
+        "detail": "brief",
+        "question": "강사 섭외는 누구와 협의하나요?",
+        "status": "ok",
+        "first_text_seconds": 6.71,
+        "seconds": 13.94,
+        "answer": "강사 섭외는 인사혁신처 가상인재개발과 김가상 사무관과 협의 중입니다. [E-e046661ba1e3] 현재 강사료 지급은 회계과 확인을 기다리고 있으며, 서류 1건이 대기 중입니다. [E-d2cf62253046] 외부 강사 2명을 섭외하고 있습니다. [E-e765c2e5e0b4]"
+      },
+      {
+        "detail": "brief",
+        "question": "예산 집행 실적은 언제까지 어디에 보고하나요?",
+        "status": "ok",
+        "first_text_seconds": 11.81,
+        "seconds": 29.0,
+        "answer": "월간 실적 보고는 매월 10일까지 회계과에 보고해야 합니다 [E-845be1931a74] . 월간 보고서 작성 절차는 실적 취합 후 예산 내역 대조, 팀장 검토를 거쳐 제출합니다 [E-bbbb32334b7f] . 보고서 제출 마감일은 2026년 11월 14일입니다 [E-e90c0fd4482d]"
+      },
+      {
+        "detail": "detailed",
+        "question": "월간 보고서 제출 마감은 언제인가요?",
+        "status": "ok",
+        "first_text_seconds": 14.76,
+        "seconds": 23.65,
+        "answer": "- 월간 보고서 제출 마감일은 2026년 11월 14일입니다. [E-e90c0fd4482d]"
+      },
+      {
+        "detail": "detailed",
+        "question": "구매 요청은 어떤 순서로 처리하나요?",
+        "status": "ok",
+        "first_text_seconds": 4.54,
+        "seconds": 11.44,
+        "answer": "- 구매 요청서 작성: 품목, 수량, 사용 목적을 명시합니다. [E-6566edc237cd]\n- 예산 확인: 가상회계팀에 요청합니다. [E-0c4eadb7a941]\n- 담당자 검토: [E-6566edc237cd]\n- 결재: [E-6566edc237cd]\n- 발주: [E-6566edc237cd]"
+      },
+      {
+        "detail": "detailed",
+        "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+        "status": "ok",
+        "first_text_seconds": 5.08,
+        "seconds": 7.46,
+        "answer": "- 참석자 명단 확정 [E-e3e9d86f87f3]\n- 강의자료 검토 [E-e3e9d86f87f3]"
+      },
+      {
+        "detail": "detailed",
+        "question": "강사 섭외는 누구와 협의하나요?",
+        "status": "ok",
+        "first_text_seconds": 4.25,
+        "seconds": 7.16,
+        "answer": "- 강사 섭외는 인사혁신처 가상인재개발과 김가상 사무관과 협의 중입니다. [E-e046661ba1e3]"
+      },
+      {
+        "detail": "detailed",
+        "question": "예산 집행 실적은 언제까지 어디에 보고하나요?",
+        "status": "ok",
+        "first_text_seconds": 3.81,
+        "seconds": 12.36,
+        "answer": "- 예산 집행 실적 보고 기한: 2026년 11월 14일 [E-e90c0fd4482d]\n- 보고 주체: 회계과 [E-845be1931a74]\n- 보고 방법: 실적표와 예산 사용 내역을 첨부 [E-845be1931a74]\n- 보고 절차: 실적 취합 → 예산 내역 대조 → 팀장 검토 → 제출 [E-bbbb32334b7f]"
+      }
+    ]
+  },
+  {
+    "model_file": "Qwen3.8-4B-Q4_K_M.gguf",
+    "model_sha256": "dec96e8cf2e11b613bb46513dec485377f9ca5a351e71712ee0e244f287c6790",
+    "prompt_format": "chatml",
+    "engine": "llama.cpp b12140 CPU",
+    "threads": 8,
+    "machine": "Darwin x86_64",
+    "measured_at": "2026-11-07T05:28:03",
+    "data": "합성 모의데이터 8개 파일",
+    "answers_ok": "10/10",
+    "classification": {
+      "status": "ok",
+      "items": 35,
+      "seconds": 48.06,
+      "categories": {
+        "일정": 3,
+        "현안": 2,
+        "담당": 1,
+        "절차": 7,
+        "기타": 22
+      }
+    },
+    "total_seconds": 144.1,
+    "answers": [
+      {
+        "detail": "brief",
+        "question": "월간 보고서 제출 마감은 언제인가요?",
+        "status": "ok",
+        "first_text_seconds": 8.47,
+        "seconds": 11.61,
+        "answer": "월간 보고서 제출 마감은 2026년 11월 14일입니다. [E-e90c0fd4482d]"
+      },
+      {
+        "detail": "brief",
+        "question": "구매 요청은 어떤 순서로 처리하나요?",
+        "status": "ok",
+        "first_text_seconds": 3.89,
+        "seconds": 7.49,
+        "answer": "구매 요청은 요청서 등록 → 예산 확인 → 담당자 검토 → 결재 → 발주의 순서로 처리합니다. [E-6566edc237cd]"
+      },
+      {
+        "detail": "brief",
+        "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+        "status": "ok",
+        "first_text_seconds": 3.47,
+        "seconds": 6.02,
+        "answer": "교육 준비에서 아직 확인할 일은 참석자 명단 확정과 강의자료 검토입니다. [E-e3e9d86f87f3]"
+      },
+      {
+        "detail": "brief",
+        "question": "강사 섭외는 누구와 협의하나요?",
+        "status": "ok",
+        "first_text_seconds": 3.84,
+        "seconds": 7.01,
+        "answer": "강사 섭외는 인사혁신처 가상인재개발과 김가상 사무관과 협의 중입니다. [E-e046661ba1e3]"
+      },
+      {
+        "detail": "brief",
+        "question": "예산 집행 실적은 언제까지 어디에 보고하나요?",
+        "status": "ok",
+        "first_text_seconds": 3.72,
+        "seconds": 6.37,
+        "answer": "월간 실적 보고는 매월 10일까지 회계과에 보고합니다. [E-845be1931a74]"
+      },
+      {
+        "detail": "detailed",
+        "question": "월간 보고서 제출 마감은 언제인가요?",
+        "status": "ok",
+        "first_text_seconds": 4.47,
+        "seconds": 12.84,
+        "answer": "- 제출 마감일: 2026년 11월 14일 [E-e90c0fd4482d]\n- 담당자: 가상담당자 [E-f216efedeeb7]\n- 제출 절차: 실적 취합 → 예산 내역 대조 → 팀장 검토 → 제출 [E-bbbb32334b7f]\n- 제출 전 팀장님께 구두 공유 권장 [E-cfa88c6ba98e]"
+      },
+      {
+        "detail": "detailed",
+        "question": "구매 요청은 어떤 순서로 처리하나요?",
+        "status": "ok",
+        "first_text_seconds": 4.32,
+        "seconds": 7.71,
+        "answer": "- 구매 요청은 요청서 등록 → 예산 확인 → 담당자 검토 → 결재 → 발주의 순서로 처리합니다. [E-6566edc237cd]"
+      },
+      {
+        "detail": "detailed",
+        "question": "교육 준비에서 아직 확인할 일은 무엇인가요?",
+        "status": "ok",
+        "first_text_seconds": 4.13,
+        "seconds": 7.0,
+        "answer": "- 참석자 명단 확정입니다. [E-e3e9d86f87f3]\n- 강의자료 검토입니다. [E-e3e9d86f87f3]"
+      },
+      {
+        "detail": "detailed",
+        "question": "강사 섭외는 누구와 협의하나요?",
+        "status": "ok",
+        "first_text_seconds": 4.99,
+        "seconds": 8.4,
+        "answer": "- 강사 섭외는 인사혁신처 가상인재개발과 김가상 사무관과 협의 중입니다. [E-e046661ba1e3]"
+      },
+      {
+        "detail": "detailed",
+        "question": "예산 집행 실적은 언제까지 어디에 보고하나요?",
+        "status": "ok",
+        "first_text_seconds": 5.1,
+        "seconds": 15.74,
+        "answer": "- 예산 집행 실적은 매월 10일까지 회계과에 보고합니다. [E-845be1931a74]\n- 월간 보고서 작성 절차는 실적 취합 → 예산 내역 대조 → 팀장 검토 → 제출입니다. [E-bbbb32334b7f]\n- 월간 보고서 제출 마감은 2026-11-14입니다. [E-e90c0fd4482d]"
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+# The custom surfaces use a light palette; widgets must use the same palette.
+[theme]
+base = "light"
+primaryColor = "#174fa6"
+backgroundColor = "#f5f7fa"
+secondaryBackgroundColor = "#f3f6fa"
+textColor = "#24344a"
+# One Korean UI font on every Windows PC (Noto Sans KR only exists on newer Windows 11 builds).
+font = "Malgun Gothic, Apple SD Gothic Neo, sans-serif"
+
+[server]
+address = "127.0.0.1"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Keep the native Running/Stop controls; CSS hides only developer menu entries.
+toolbarMode = "viewer"

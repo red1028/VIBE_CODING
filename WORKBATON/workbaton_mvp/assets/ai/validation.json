@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-05",
+  "platform": "Intel Mac x86_64; CPU only",
+  "target_profile": "Windows x64, RAM 16GB+, CPU only; target validation pending",
+  "model": "Qwen3-4B-Q4_K_M.gguf",
+  "engine": "llama.cpp b6000",
+  "synthetic_classification": {
+    "correct": 4,
+    "total": 4,
+    "seconds": 12.05
+  },
+  "synthetic_answers": [
+    {
+      "case": "monthly report deadline and attachments",
+      "seconds": 19.68,
+      "expected_fields_present": true,
+      "citations_valid": true
+    },
+    {
+      "case": "purchase procedure",
+      "seconds": 16.6,
+      "expected_fields_present": true,
+      "citations_valid": true
+    },
+    {
+      "case": "training outstanding work",
+      "seconds": 19.37,
+      "expected_fields_present": true,
+      "citations_valid": true
+    }
+  ],
+  "automated_tests": {
+    "passed": 69,
+    "total": 70,
+    "known_baseline_failure": "test_actual_korean_scan (same failure reproduced on original code)"
+  },
+  "limits": [
+    "Tiny synthetic sample; no broad Korean public-sector quality guarantee",
+    "No clean Windows installer execution tested",
+    "Keyword retrieval, no embedding model",
+    "Database not encrypted at application layer"
+  ],
+  "native_ui_test": {
+    "classification_seconds": 24.56,
+    "answer_seconds": 14.9,
+    "result": "passed; actual model invoked by Streamlit controls against an isolated temporary DB"
+  }
+}

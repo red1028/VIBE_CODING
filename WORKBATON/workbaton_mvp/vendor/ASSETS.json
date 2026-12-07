@@ -1,0 +1,729 @@
+{
+  "engine": "llama.cpp b6000",
+  "platforms": [
+    "macos-x64",
+    "windows-x64"
+  ],
+  "files": [
+    {
+      "path": "llama/macos-x64/build/bin/LICENSE",
+      "size": 1078,
+      "sha256": "e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d",
+      "executable": false
+    },
+    {
+      "path": "llama/macos-x64/build/bin/LICENSE-curl",
+      "size": 1053,
+      "sha256": "55467d323c2e3de4eb87ab345799b25e6f0967a8cfae0b70f36c2a42c0cfc931",
+      "executable": false
+    },
+    {
+      "path": "llama/macos-x64/build/bin/LICENSE-httplib",
+      "size": 1074,
+      "sha256": "f8c53951438545b8ed61176d9071bd1039e81502f9ec9590b85ccd5c71a08473",
+      "executable": false
+    },
+    {
+      "path": "llama/macos-x64/build/bin/LICENSE-jsonhpp",
+      "size": 1075,
+      "sha256": "c0d068392ea65358b798b8c165103560f06e9e3b38c4ab4e2d8810a7b931af86",
+      "executable": false
+    },
+    {
+      "path": "llama/macos-x64/build/bin/LICENSE-linenoise",
+      "size": 1472,
+      "sha256": "211358a422262efacbd4618154d97ab2e28aea15265aaebf1d58ffb3a775b1af",
+      "executable": false
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libggml-base.dylib",
+      "size": 609856,
+      "sha256": "cd0ff866fb20578f97e7ef68247492f4e601cd97cd1119b1c9431435aeceb20c",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libggml-blas.dylib",
+      "size": 58176,
+      "sha256": "9e76c40eac0df5e9db84b42de406927c6b36182b78ee5f5855c00a3fea2645b5",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libggml-cpu.dylib",
+      "size": 984792,
+      "sha256": "0ff371726f954395ccff5be69a96736cfd22530305e09873c5c763b9e62bcb01",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libggml-rpc.dylib",
+      "size": 127424,
+      "sha256": "0ecd1572693e24137e89c8ea82c4c048f806c570c55c9afd8fc0196cf3fc7808",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libggml.dylib",
+      "size": 59136,
+      "sha256": "30f1105ea4c671779aca3fd93e7aa76f429c0f993767aad0b6b8fca834205a92",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libllama.dylib",
+      "size": 1935288,
+      "sha256": "27c9538b9bbf128cad0227da4deb8840093919b4c3e32af0e0684db22ce863df",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/libmtmd.dylib",
+      "size": 682128,
+      "sha256": "ac86e2b19dcc0c4f93c50cec45a66f94ab3cc2b27836edb5cc54a0c4b915317e",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-batched",
+      "size": 2209248,
+      "sha256": "3590dd59413ca8374cd3937f0369eaf98c7fc8691527e6e5e8d1e9141ffa8fc5",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-batched-bench",
+      "size": 2208936,
+      "sha256": "674548163918c803ff25fa92d99b400a1d0b43c6f9d1222e1fa4d7c068d77648",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-bench",
+      "size": 407520,
+      "sha256": "4618726cf9e60fa2fcc68b367c993925259af963ab4ef6007ebf28e4c2457bce",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-cli",
+      "size": 2245600,
+      "sha256": "302a11ad9acdff0ecabdb54262907aa92274cb4c7e2156608feb8d154d2b46e1",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-convert-llama2c-to-ggml",
+      "size": 266024,
+      "sha256": "b009c19540a1f1fd76043c09c1662a23417fcc087a0b6110fa276f70bf4b99b0",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-cvector-generator",
+      "size": 2248320,
+      "sha256": "9bac90541c1e2ad9e626fce6b56fc6bec62cc5904c871510aa12f67c9bf2b43e",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-diffusion-cli",
+      "size": 2226152,
+      "sha256": "c16215e176abe471dee66edac34852eb17fb1bda0e2d97c151a9e4818a4b4e5e",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-embedding",
+      "size": 2226696,
+      "sha256": "a5caf647e15424c854dc63371acd6963f794f4bc0fcbc48b7e0d82e4b2780114",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-eval-callback",
+      "size": 2209344,
+      "sha256": "51dd4a047d3285a3149ad01f710061d5546fb96c78e81df1dae1d9ee0567827a",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-export-lora",
+      "size": 2232720,
+      "sha256": "bdba047713533228ce26ff0a8dfd29d94d48d2e6eb64bb5f6db7f6c3eb7f37d6",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-finetune",
+      "size": 2209568,
+      "sha256": "5d6ed710366d53e9a8f53badd7d309d1c596bad01ca86cf51260388ce576c40c",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gemma3-cli",
+      "size": 33896,
+      "sha256": "a4a5fae291295ec63e4a52ca04ff6f527eac48f9aa22c56232c87bafc4dc49a2",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gen-docs",
+      "size": 2208904,
+      "sha256": "b004925f60f1623c3119f2ab5d009d19665cae3c5738427ca5e610787146aee8",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gguf",
+      "size": 38768,
+      "sha256": "1341247f8dd7a5087ddaf113db27b45642936f2ef5236c100200b2d32416496f",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gguf-hash",
+      "size": 110080,
+      "sha256": "60cc2622824acd8b92afe6fff039add9ac9964d967d7162451ec22e274d401c2",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gguf-split",
+      "size": 91792,
+      "sha256": "43ea9ac9130edaa5efb2b276eccceb56978a2289e72a26e71a120596fa287566",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-gritlm",
+      "size": 2226256,
+      "sha256": "284a43592c0f3186ae03594a6213d2d096d82f61a8f2238df7c7d10a0691a16b",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-imatrix",
+      "size": 2306600,
+      "sha256": "87ef78be48190c428bbdf8a3ad9e3fcf58db86589486b1afcca121091e50296d",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-llava-cli",
+      "size": 33896,
+      "sha256": "ed8d3f1d09edc8037088ef2ef1343a5418f991272656861dfbd7836118e17d66",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-lookahead",
+      "size": 2225944,
+      "sha256": "a41df2d2aec487f67dac01034042901ffdf13998a1fb18c838ff1767ac9581f3",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-lookup",
+      "size": 2251000,
+      "sha256": "90df4fd6d4284b21d9cc418cd6f000b2ace2471d711ebdf43076aab5e751d375",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-lookup-create",
+      "size": 2233912,
+      "sha256": "67b0e2e9483b7c84597d5dc5d26a093450a6007a0cd3e33a242c9fb9b302bd98",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-lookup-merge",
+      "size": 84744,
+      "sha256": "a9bca3bfa4a5ea4a5fa7796eddbf9ffe8bcbc051bf089e2b0a0418845a4ff3b3",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-lookup-stats",
+      "size": 2250800,
+      "sha256": "0b4988add83b4b577e7dd24086becde16b073cc58d9b83db9f5d8cd565d3ad6c",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-minicpmv-cli",
+      "size": 33896,
+      "sha256": "edd1198aa1d30a328de9586218e4a76b4f961aa03c7f5d9fb6be22cbb95eb617",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-mtmd-cli",
+      "size": 2229328,
+      "sha256": "6d107a4351b5555549b60fad04c6edd38f585aa22654f936e6debff4656887fa",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-parallel",
+      "size": 2226520,
+      "sha256": "33bce93d801e5a43e6e58452721255323f1382df668e64c3e211cddf126ef01d",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-passkey",
+      "size": 2209280,
+      "sha256": "57e055836d59f0356699cd504b97b2559fc7af05f3bfb3d17e8552a32695938d",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-perplexity",
+      "size": 2300056,
+      "sha256": "3593ca8c0e29bbd42546b1a8ea59ecdbf2e5e31344163f9d35af97bd86f20d3a",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-q8dot",
+      "size": 51264,
+      "sha256": "b025bfca4c889457cd92776e8d8e0807f9be867871fbc7008e6687148c16175b",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-quantize",
+      "size": 287936,
+      "sha256": "f838df795447ed989207cda1a26ff0b797dd8c25a719c37ce6e70d4a272b6598",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-qwen2vl-cli",
+      "size": 33896,
+      "sha256": "e7a82c13ab9f01db4658902082e32cc345d837a3c46fbcfb1e3aa60d256a8d96",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-retrieval",
+      "size": 2228144,
+      "sha256": "af84e80eb1223fe7807d50e655d129e0012512cda2319a6cadce50718e7f278e",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-run",
+      "size": 1850976,
+      "sha256": "c6be47173d0af21eac2a65325d082ad204689f7427e863378f58987a0097fbea",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-save-load-state",
+      "size": 2209584,
+      "sha256": "a32f1ef777659584948658deb8fad731a67f282741340494e68a7be4c1339dc7",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-server",
+      "size": 5248400,
+      "sha256": "4f82fabf9f25883c67472c2ddcc5376f9664d2c09b16af1feacbc4999c09e1de",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-simple",
+      "size": 37112,
+      "sha256": "4ea114cf4bcf575ff63e469354237543bc93538e0b641ea16eab8b788a6c0c3e",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-simple-chat",
+      "size": 55896,
+      "sha256": "a986ee2afad6fbfc404599acb3fc99b9b79cd6b46b52f81eddf7614666d3a486",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-speculative",
+      "size": 2245912,
+      "sha256": "aa1b20657fdab0dccb8d740b69950b07ab19732638bee6e1a53a4c321557783b",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-speculative-simple",
+      "size": 2226776,
+      "sha256": "b4be3b1369015e4679409f59bbca78755fb1bba0f13929285575b22f5ba12d70",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-tokenize",
+      "size": 246904,
+      "sha256": "a114ed0d16340767b38b99ca6d01a84690d13d3ec8d2a6affeba07d683966d92",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-tts",
+      "size": 2330312,
+      "sha256": "b58be92b52a1edab2394076fab25476d8bf613552fafea11b24c3e02bf3a4049",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/llama-vdot",
+      "size": 52208,
+      "sha256": "1a27c1c5c9d1fa04c78bc7ed2c43a6b88fe55a860aa850cbd15e7ef08833e353",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/rpc-server",
+      "size": 55248,
+      "sha256": "d92e0ad39414611618fe132c34a04783ade1915a80e09fca82026f9f8aa9c6dc",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-arg-parser",
+      "size": 2225856,
+      "sha256": "204c628d4e3c875cd14fa127b4b1568c4a1b21751dcec389adbbd02cab2b40b2",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-autorelease",
+      "size": 35048,
+      "sha256": "3e5f8ae3d3e71cbdc054738e8fa82a554923b4b053bbabca9de9aac984a979be",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-backend-ops",
+      "size": 628648,
+      "sha256": "dfab9980bd2d1f8762447b23b3d0fcc74a6008f2cd65e137d33d862d1dee4fc0",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-barrier",
+      "size": 37376,
+      "sha256": "90d75230e26593f58600f28199ec40b5902c23ad9e8aaacba8169158a162a380",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-c",
+      "size": 16560,
+      "sha256": "f471dc8be505d3af7ee1d26f5db40db6119d31a84aa14ad6bc349441f74a9e04",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-chat",
+      "size": 1857352,
+      "sha256": "4adfe876e0f3741901130e1a5a4de729eb80a3a396f50eab54699066339272db",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-chat-parser",
+      "size": 537656,
+      "sha256": "8107d272ede23cbf6866d3bc9c70a5750da9205163dcf4711c70d27c56cbf830",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-chat-template",
+      "size": 1745552,
+      "sha256": "de49411167559598e43b1d7f61686df0aa623e2a94ad86b4938d588c82c4b793",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-gbnf-validator",
+      "size": 38872,
+      "sha256": "79293a14893e646cdb81b24235fe33e702de04d13dc516625726706b0417788f",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-gguf",
+      "size": 92248,
+      "sha256": "db7ed0ab41e379b84092f3a4b60312418692f6124067212038256909e182f852",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-grammar-integration",
+      "size": 740128,
+      "sha256": "95592499e72626efdc867eb12403d814739778b1f56b982862ca5c5cfe715ad2",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-grammar-parser",
+      "size": 52808,
+      "sha256": "b178068e897ad137e369c279261d7aa87e5bbf62baa6226b095810206aff489b",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-json-partial",
+      "size": 226704,
+      "sha256": "3d90012381edae0b64c59e6d4b8d0a2275ebb2e1a82973609ea0ba9581eb1520",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-json-schema-to-grammar",
+      "size": 694952,
+      "sha256": "a90204191819eaf237209387ce6776f2d86f08a47295213ea8aaaf9ec7ef6a23",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-llama-grammar",
+      "size": 72400,
+      "sha256": "7768a2194ac66d94f350b315c190f352a2352dc33691792f2669b39514856164",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-log",
+      "size": 56848,
+      "sha256": "40943e895f3e0dd9a69bbd77f24dceb2f41962ed451f46f87ecb293f7d57ef4d",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-model-load-cancel",
+      "size": 33632,
+      "sha256": "b15246966d6a238a113887da1ad842f62942b73a1a736def1482faaa9bb3ec71",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-mtmd-c-api",
+      "size": 34328,
+      "sha256": "d056e8e73f9dbb3182dc1cb041272d7e6caf7621a43f2613b24df3c327a44681",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-quantize-fns",
+      "size": 34200,
+      "sha256": "21156e30b80e5b186c0681b66a5f99aae70dde5e48156024b26500bb7ccc7d88",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-quantize-perf",
+      "size": 61224,
+      "sha256": "bcaf88071bee5e140b8783f78676879962a8c451ec5a76fef1d8905631560332",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-quantize-stats",
+      "size": 169296,
+      "sha256": "28fe0821ab85d70cf5e0652afcdd5d0c67fd2285b280c6f040e9199239b5af48",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-regex-partial",
+      "size": 308488,
+      "sha256": "f70d75013842c7f89f7c27ef4fe0d39946adc4ce091d80def85ea3acf9a46217",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-rope",
+      "size": 51584,
+      "sha256": "6f0311127425a97020190093654d5399a6ef8c4d4b8bff9fbe65103635adb446",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-sampling",
+      "size": 71512,
+      "sha256": "e908eb837944f3f62ab934d1d1150df0fdd083964f0910810f951faaf3093999",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-thread-safety",
+      "size": 2209656,
+      "sha256": "dfc9387e2cb0cc45d2ea41345544a5e6c3e6203f908c2959520131961d1e2b06",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-tokenizer-0",
+      "size": 249352,
+      "sha256": "3992576b1ac9278e9ed2b4250c11bbd976f0d829f9e3d72de1e54528c17d11f7",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-tokenizer-1-bpe",
+      "size": 246208,
+      "sha256": "b5c4a8f1bbe78cf32526ee73c79fabc9349e81ba8f26fd1a17de3e74f0556ca0",
+      "executable": true
+    },
+    {
+      "path": "llama/macos-x64/build/bin/test-tokenizer-1-spm",
+      "size": 245872,
+      "sha256": "fd894a250ee01bb6090ecd398841090a0c7dac296b9d64302af1534d93b85cac",
+      "executable": true
+    },
+    {
+      "path": "llama/windows-x64/LICENSE-curl",
+      "size": 1062,
+      "sha256": "55f407e7e7100c3188c8988374f472e0a7c0ecaf7ee3ff4796ea391274cc346d",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/LICENSE-httplib",
+      "size": 1095,
+      "sha256": "d5eab7ee2adb2247b367450741f932c6820a883a45ea682a4e2588a8d28b88e9",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/LICENSE-jsonhpp",
+      "size": 1096,
+      "sha256": "61e08da79c44061654015ce6b0c4061c23ee1dd18237fbf09e9bfda3c0ea2831",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/LICENSE-linenoise",
+      "size": 1498,
+      "sha256": "6d7830bc0b53fa551168ef13b12e27073f451edd751d4b4b2ff03442cfe77378",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-base.dll",
+      "size": 640000,
+      "sha256": "434d7214e88269bd2f0b0ddecbfc0a604e312eafd793a2b4a25d706ea5a2a5d8",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-alderlake.dll",
+      "size": 802816,
+      "sha256": "6219d6af471df233177248767648431ed18c16d894b4b3c6071c0ee1386a8c46",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-haswell.dll",
+      "size": 804864,
+      "sha256": "43db88c3c15d5a7d8b4bd537fad137dbf982b417dc00704a5028f34521bff934",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-icelake.dll",
+      "size": 1000960,
+      "sha256": "0c788f6a98ea2b1a34d589227d715e52fa8b13c9ad8ecdeb0511179c31840aeb",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-sandybridge.dll",
+      "size": 740864,
+      "sha256": "41b3bb461dfd3b944a7818a1e7b4d0378944529f856199dc1c412770651efa5e",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-sapphirerapids.dll",
+      "size": 1263616,
+      "sha256": "3b045ea0452459d9b5eda467a96f87bc7d2915512cddce9af837cdd2a8414c74",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-skylakex.dll",
+      "size": 997888,
+      "sha256": "8f2a2dde5df2e607b059855c5b1200acf126fdf2c5e6d5cd8ef73003d7e212b8",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-sse42.dll",
+      "size": 642560,
+      "sha256": "ee256abb7857bf7fbfdf07c8714ffa624b1e738e74965c75ed2f73404e518533",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-cpu-x64.dll",
+      "size": 632832,
+      "sha256": "2ca919d5fd20441f8726eb66a05dbd7642463ddc7c2dd94aa28e317e7e8c07a0",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml-rpc.dll",
+      "size": 130560,
+      "sha256": "1facb12f87324a8020e39ea2da2d07ff1e3bacbda8fa55bb87ae0817ff0fdfd3",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/ggml.dll",
+      "size": 93696,
+      "sha256": "4d49f97674f1c95c33103ed6e7563b468d9dfa5b7b540c76ef315449cb464af5",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/libcurl-x64.dll",
+      "size": 3144776,
+      "sha256": "5bd5fda8cf2bef630dd4eed5e60b65af2aed9c76c1818c36133701c09cf6d0ac",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/libomp140.x86_64.dll",
+      "size": 634936,
+      "sha256": "9ab1cb787e52b2a36133899c01c1db1f876067d1471cd224ead85f40a8152b99",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-batched-bench.exe",
+      "size": 2518016,
+      "sha256": "5fc8e6213028137a4ed38c149f7d0e23b6ef7b3d25d5a2d3e1007f1ad8978cf2",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-bench.exe",
+      "size": 406528,
+      "sha256": "49481808435b2c3ceabf0686a2c3ffb3e9c15844ef2d329b908218b65124647f",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-cli.exe",
+      "size": 2542080,
+      "sha256": "f0abc7d39bd7742c6c446f7e50f127504d5ba68b7308fc5fbe8848d95002f116",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-gemma3-cli.exe",
+      "size": 27648,
+      "sha256": "8a08cc9dcb50c7e0f12205447e4d90133a628f6e280443fab2601ce53317bad6",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-gguf-split.exe",
+      "size": 60416,
+      "sha256": "5556c0d253886634d5789d4aa2dc4cbb7f48c2eef27f8a63613bcc86952a6d80",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-imatrix.exe",
+      "size": 2607616,
+      "sha256": "f9be05bf054d852393df5e1d4bb9329f17eb702d5d376f234bada24535b7048c",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-llava-cli.exe",
+      "size": 27648,
+      "sha256": "8a08cc9dcb50c7e0f12205447e4d90133a628f6e280443fab2601ce53317bad6",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-minicpmv-cli.exe",
+      "size": 27648,
+      "sha256": "8a08cc9dcb50c7e0f12205447e4d90133a628f6e280443fab2601ce53317bad6",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-mtmd-cli.exe",
+      "size": 2524672,
+      "sha256": "d72ad1cd489ce3205f32ecae5612ab646777877343480940dd0273a19fe52f7f",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-perplexity.exe",
+      "size": 2645504,
+      "sha256": "c21ee342af8ffd2b16763adcc2953ff0dbc2062a8b0b0aeb6b2c637d22daadf1",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-quantize.exe",
+      "size": 266752,
+      "sha256": "d6c23be63d16756f2e887f5af0a3e9c90594c9dc6151441f6631f0aca3ee30df",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-qwen2vl-cli.exe",
+      "size": 27648,
+      "sha256": "8a08cc9dcb50c7e0f12205447e4d90133a628f6e280443fab2601ce53317bad6",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-run.exe",
+      "size": 1984000,
+      "sha256": "af22e1ab320ec3af381bf80cf5964151bb781ecbce51f03fc9c0b1501e079449",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-server.exe",
+      "size": 5690880,
+      "sha256": "9691cccc62823a54330bae6564d3ad6a8df20d8cfe0361f49f8a56921ae77699",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-tokenize.exe",
+      "size": 207360,
+      "sha256": "72a62fa81d083ab174c127561411637a090b7401dd960b9e6ad874320aff41ad",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama-tts.exe",
+      "size": 2626560,
+      "sha256": "ed8872be5e7653fdbb8a679185c53b2fd13ed99e263c565975b85819f7db8d90",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/llama.dll",
+      "size": 1834496,
+      "sha256": "981860004efecc95393df6de7288c39b7e34834c620524ca8e9c29d4d9c84019",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/mtmd.dll",
+      "size": 672768,
+      "sha256": "da517a76a27c9863edf5e7d95f07d8ea439181ff2d8473b333b6e84117dc128f",
+      "executable": false
+    },
+    {
+      "path": "llama/windows-x64/rpc-server.exe",
+      "size": 51712,
+      "sha256": "50ddc2afff8d6baa9c4ea86e82801c352b04491af1871627c6c71df81e4e0145",
+      "executable": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+    "date":  "2026-11-06",
+    "release":  "0.4.0-r1",
+    "scope":  "Synthetic data on Windows development PC; not clean-PC acceptance",
+    "source_tests_passed":  72,
+    "ui_tests_passed":  10,
+    "zip_bytes":  2896809859,
+    "zip_sha256":  "e0abdc0bd6363b5dce4034c8600c5d760d26523c7d0a707dd1124ddffda95bd3",
+    "zip_crc_entries":  4010,
+    "zip_crc_passed":  true,
+    "frozen_executable":  {
+                              "frozen":  true,
+                              "platform":  "Windows-11-10.0.26100-SP0",
+                              "python":  "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+                              "synthetic_only":  true,
+                              "check_revision":  "r1-resource-cwd",
+                              "checks":  {
+                                             "sqlite_fts5_trigram":  true,
+                                             "txt_docx_xlsx":  true,
+                                             "docx_export":  true,
+                                             "save_restore":  true,
+                                             "english_korean_ocr":  true,
+                                             "folder_dialog_runtime":  true,
+                                             "frozen_ui_pages":  true,
+                                             "frozen_ai_answer_classification":  true,
+                                             "engine_stopped":  true
+                                         },
+                              "inference":  {
+                                                "reused_model":  false,
+                                                "startup_seconds":  3.86,
+                                                "inference_seconds":  6.625,
+                                                "total_seconds":  10.485,
+                                                "tokens_cached":  179,
+                                                "timings":  {
+                                                                "cache_n":  0,
+                                                                "prompt_n":  153,
+                                                                "prompt_ms":  3336.446,
+                                                                "prompt_per_token_ms":  21.80683660130719,
+                                                                "prompt_per_second":  45.85717856665446,
+                                                                "predicted_n":  27,
+                                                                "predicted_ms":  3262.76,
+                                                                "predicted_per_token_ms":  125.49076923076925,
+                                                                "predicted_per_second":  7.968713604433056
+                                                            }
+                                            },
+                              "passed":  true,
+                              "elapsed_seconds":  18.797
+                          },
+    "web_server":  {
+                       "health":  "ok",
+                       "listeners":  [
+                                         {
+                                             "LocalAddress":  "127.0.0.1",
+                                             "LocalPort":  8502
+                                         }
+                                     ],
+                       "passed":  true
+                   },
+    "mac_new_model_runtime":  "not verified",
+    "clean_offline_windows_without_python":  "not verified"
+}
